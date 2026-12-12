@@ -44,6 +44,7 @@
 
 <!-- OSS:START -->
 <p>
+  <a href="https://github.com/Talkdedsec/tlk-see"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v1/oss/tlk-see-en-dark.svg"><img width="100%" src="assets/v1/oss/tlk-see-en-light.svg" alt="tlk-see: TempleOS's oracle in your terminal and your browser - GodWord, scripture, songs and sprites, driven by your keystrokes"></picture></a>
   <a href="https://github.com/Talkdedsec/talkdedsec-code"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v1/oss/talkdedsec-code-en-dark.svg"><img width="100%" src="assets/v1/oss/talkdedsec-code-en-light.svg" alt="talkdedsec-code: Code editor for Windows on the open-source VS Code core: Open VSX, five themes, Turkish UI and a native installer."></picture></a>
   <a href="https://github.com/Talkdedsec/tlk-visual"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v1/oss/tlk-visual-en-dark.svg"><img width="100%" src="assets/v1/oss/tlk-visual-en-light.svg" alt="tlk-visual: Whole-screen colour engine for Windows, written straight to the display gamma ramp."></picture></a>
   <a href="https://github.com/Talkdedsec/tlk-wymcmd"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v1/oss/tlk-wymcmd-en-dark.svg"><img width="100%" src="assets/v1/oss/tlk-wymcmd-en-light.svg" alt="tlk-wymcmd: Finds out what launched that console window — scheduled task, service, registry key or click — hours after it closed."></picture></a>
@@ -59,13 +60,12 @@
   <a href="https://github.com/Talkdedsec/tlk-dpi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v1/oss/tlk-dpi-en-dark.svg"><img width="100%" src="assets/v1/oss/tlk-dpi-en-light.svg" alt="tlk-dpi: DPI bypass tool for Windows that splits TLS and HTTP handshakes, with a terminal UI"></picture></a>
   <a href="https://github.com/Talkdedsec/scoop-tlk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v1/oss/scoop-tlk-en-dark.svg"><img width="100%" src="assets/v1/oss/scoop-tlk-en-light.svg" alt="scoop-tlk: Scoop bucket for the Talkdedsec Windows tools - wymcmd and tlk-visual."></picture></a>
   <a href="https://github.com/Talkdedsec/easy-calc"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v1/oss/easy-calc-en-dark.svg"><img width="100%" src="assets/v1/oss/easy-calc-en-light.svg" alt="easy-calc: Percentage, discount, increase and VAT calculator. Mobile-friendly, private, English and Turkish."></picture></a>
-  <a href="https://github.com/Talkdedsec/tlk-see"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v1/oss/tlk-see-en-dark.svg"><img width="100%" src="assets/v1/oss/tlk-see-en-light.svg" alt="tlk-see: TempleOS's oracle in your terminal and your browser - GodWord, scripture, songs and sprites, driven by your keystrokes"></picture></a>
   <a href="https://github.com/Talkdedsec/tlk-color"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v1/oss/tlk-color-en-dark.svg"><img width="100%" src="assets/v1/oss/tlk-color-en-light.svg" alt="tlk-color: Screen color and display tuner for Windows: gamma, temperature, NVIDIA vibrance, profiles, custom resolutions."></picture></a>
   <a href="https://github.com/Talkdedsec/talkdedsec-optimizer"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v1/oss/talkdedsec-optimizer-en-dark.svg"><img width="100%" src="assets/v1/oss/talkdedsec-optimizer-en-light.svg" alt="talkdedsec-optimizer: Windows optimizer with 114 hardware-aware performance, privacy and cleanup tweaks, each undoable in one click."></picture></a>
   <a href="https://github.com/Talkdedsec/termanim"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v1/oss/termanim-en-dark.svg"><img width="100%" src="assets/v1/oss/termanim-en-light.svg" alt="termanim: 77 ASCII animations for the terminal: loaders, text effects, scenes, physics, 3D models and audio. Rust library + CLI gallery."></picture></a>
 </p>
 
-<sub>Synced 13 Dec 2026 · public repositories only</sub>
+<sub>Synced 12 Dec 2026 · public repositories only</sub>
 <!-- OSS:END -->
 
 <p align="right"><a href="PROJECTS.md"><b>Full project index →</b></a></p>

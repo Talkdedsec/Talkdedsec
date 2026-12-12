@@ -44,6 +44,7 @@
 
 <!-- OSS:START -->
 <p>
+  <a href="https://github.com/Talkdedsec/tlk-see"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v1/oss/tlk-see-tr-dark.svg"><img width="100%" src="assets/v1/oss/tlk-see-tr-light.svg" alt="tlk-see: TempleOS's oracle in your terminal and your browser - GodWord, scripture, songs and sprites, driven by your keystrokes"></picture></a>
   <a href="https://github.com/Talkdedsec/talkdedsec-code"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v1/oss/talkdedsec-code-tr-dark.svg"><img width="100%" src="assets/v1/oss/talkdedsec-code-tr-light.svg" alt="talkdedsec-code: Açık kaynak VS Code çekirdeği üzerinde Windows kod editörü: Open VSX, beş tema, Türkçe arayüz ve kendi kurulumu."></picture></a>
   <a href="https://github.com/Talkdedsec/tlk-visual"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v1/oss/tlk-visual-tr-dark.svg"><img width="100%" src="assets/v1/oss/tlk-visual-tr-light.svg" alt="tlk-visual: Windows için ekranın tamamını kapsayan renk motoru; doğrudan ekranın gama tablosuna yazıyor."></picture></a>
   <a href="https://github.com/Talkdedsec/tlk-wymcmd"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v1/oss/tlk-wymcmd-tr-dark.svg"><img width="100%" src="assets/v1/oss/tlk-wymcmd-tr-light.svg" alt="tlk-wymcmd: O konsol penceresini neyin açtığını buluyor — zamanlanmış görev, servis, kayıt defteri anahtarı ya da tıklama — kapandıktan saatler sonra."></picture></a>
@@ -59,13 +60,12 @@
   <a href="https://github.com/Talkdedsec/tlk-dpi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v1/oss/tlk-dpi-tr-dark.svg"><img width="100%" src="assets/v1/oss/tlk-dpi-tr-light.svg" alt="tlk-dpi: DPI bypass tool for Windows that splits TLS and HTTP handshakes, with a terminal UI"></picture></a>
   <a href="https://github.com/Talkdedsec/scoop-tlk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v1/oss/scoop-tlk-tr-dark.svg"><img width="100%" src="assets/v1/oss/scoop-tlk-tr-light.svg" alt="scoop-tlk: Scoop bucket for the Talkdedsec Windows tools - wymcmd and tlk-visual."></picture></a>
   <a href="https://github.com/Talkdedsec/easy-calc"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v1/oss/easy-calc-tr-dark.svg"><img width="100%" src="assets/v1/oss/easy-calc-tr-light.svg" alt="easy-calc: Percentage, discount, increase and VAT calculator. Mobile-friendly, private, English and Turkish."></picture></a>
-  <a href="https://github.com/Talkdedsec/tlk-see"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v1/oss/tlk-see-tr-dark.svg"><img width="100%" src="assets/v1/oss/tlk-see-tr-light.svg" alt="tlk-see: TempleOS's oracle in your terminal and your browser - GodWord, scripture, songs and sprites, driven by your keystrokes"></picture></a>
   <a href="https://github.com/Talkdedsec/tlk-color"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v1/oss/tlk-color-tr-dark.svg"><img width="100%" src="assets/v1/oss/tlk-color-tr-light.svg" alt="tlk-color: Screen color and display tuner for Windows: gamma, temperature, NVIDIA vibrance, profiles, custom resolutions."></picture></a>
   <a href="https://github.com/Talkdedsec/talkdedsec-optimizer"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v1/oss/talkdedsec-optimizer-tr-dark.svg"><img width="100%" src="assets/v1/oss/talkdedsec-optimizer-tr-light.svg" alt="talkdedsec-optimizer: Donanıma göre 114 performans, gizlilik ve temizlik ayarı sunan Windows optimizer; her biri tek tıkla geri alınır."></picture></a>
   <a href="https://github.com/Talkdedsec/termanim"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v1/oss/termanim-tr-dark.svg"><img width="100%" src="assets/v1/oss/termanim-tr-light.svg" alt="termanim: 77 ASCII animations for the terminal: loaders, text effects, scenes, physics, 3D models and audio. Rust library + CLI gallery."></picture></a>
 </p>
 
-<sub>13 Ara 2026 tarihinde eşitlendi · yalnızca açık depolar</sub>
+<sub>12 Ara 2026 tarihinde eşitlendi · yalnızca açık depolar</sub>
 <!-- OSS:END -->
 
 <p align="right"><a href="PROJECTS.tr.md"><b>Tüm proje dizini →</b></a></p>
