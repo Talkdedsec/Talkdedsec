@@ -17,7 +17,6 @@ const L = {
     ossFallback: "Nothing public yet. Repositories are opened one at a time.",
     index: "Full project index →",
     contact: [
-      ["talkdedsec@proton.me", "mailto:talkdedsec@proton.me"],
       ["Contact", "https://talkdedsec.com/contact"],
       ["Tools", "https://talkdedsec.com/tools"],
       ["Games", "https://talkdedsec.com/games"],
@@ -37,7 +36,6 @@ const L = {
     ossFallback: "Henüz public depo yok. Depolar tek tek açılıyor.",
     index: "Tüm proje dizini →",
     contact: [
-      ["talkdedsec@proton.me", "mailto:talkdedsec@proton.me"],
       ["İletişim", "https://talkdedsec.com/contact"],
       ["Araçlar", "https://talkdedsec.com/tools"],
       ["Oyunlar", "https://talkdedsec.com/games"],
