@@ -3,9 +3,9 @@
   @keyframes pass { 0% { transform: translateX(0); opacity: 0 } 8% { opacity: 1 } 45%,100% { transform: translateX(1280px); opacity: 0 } }
   @keyframes tick { 0%,100% { transform: scaleY(1) } 50% { transform: scaleY(.45) } }
   @keyframes nudge { 0%,70%,100% { transform: none } 82% { transform: translate(3px,-3px) } }
-  .pass { animation: pass 7s 2.0s ease-in-out infinite }
-  .tick { transform-box: fill-box; transform-origin: center; animation: tick 4s 2.0s ease-in-out infinite }
-  .nudge { animation: nudge 7s 2.0s ease-in-out infinite }
+  .pass { animation: pass 7s 1.0s ease-in-out infinite }
+  .tick { transform-box: fill-box; transform-origin: center; animation: tick 4s 1.0s ease-in-out infinite }
+  .nudge { animation: nudge 7s 1.0s ease-in-out infinite }
 </style>
 <rect width="1280" height="96" fill="#FFFFFF"/>
 <rect x="0" y="95" width="1280" height="1" fill="#E3E5E8"/>
