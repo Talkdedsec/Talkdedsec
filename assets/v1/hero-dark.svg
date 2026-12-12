@@ -8,7 +8,6 @@
   @keyframes wipe { 0% { transform: translateX(0) scaleX(0) } 48%,52% { transform: translateX(0) scaleX(1) } 100% { transform: translateX(400px) scaleX(0) } }
   @keyframes track { from { opacity: 0; letter-spacing: 14px } to { opacity: 1; letter-spacing: 4.6px } }
   @keyframes grow { from { transform: scaleX(0) } to { transform: scaleX(1) } }
-  @keyframes rise { from { opacity: 0; transform: translateY(18px) } to { opacity: 1; transform: none } }
   @keyframes land { from { opacity: 0; transform: scale(.45) rotate(-38deg) } to { opacity: 1; transform: none } }
   @keyframes blink { 0%,46% { opacity: 1 } 47%,100% { opacity: 0 } }
   @keyframes show { from { opacity: 0 } to { opacity: 1 } }
@@ -24,7 +23,6 @@
   .word { animation: show .01s .78s both }
   .eyebrow { animation: track 1.2s .1s cubic-bezier(.16,1,.3,1) both }
   .rule { transform-origin: left; animation: grow 1.1s .7s cubic-bezier(.16,1,.3,1) both }
-  .r { animation: rise .9s cubic-bezier(.16,1,.3,1) both }
   .land { transform-origin: center; animation: land 1.3s .2s cubic-bezier(.34,1.56,.64,1) both }
   @keyframes sweep { 0% { transform: translateX(-170px); opacity: 0 } 22% { opacity: .5 } 100% { transform: translateX(580px); opacity: 0 } }
   .sw { animation: sweep 3.8s 2.2s ease-in-out infinite }
@@ -47,7 +45,6 @@
 <rect class="box rule" x="96" y="254" width="560" height="2" fill="#B6FF00"/>
 <clipPath id="bc"><rect x="96" y="251" width="560" height="8"/></clipPath>
 <g clip-path="url(#bc)"><rect class="sw" x="96" y="251" width="150" height="8" fill="#F2F4F7" opacity="0"/></g>
-<g class="r" style="animation-delay:1.05s"><text x="96" y="308" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="21" fill="#9AA1AB">Software for Windows and the web.</text></g>
 <text x="96" y="394" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" letter-spacing="1.6" fill="#5D646E">talkdedsec.com</text>
 <rect x="220.6" y="384" width="8" height="13" fill="#B6FF00" style="animation:blink 1.15s step-end infinite"/>
 </svg>

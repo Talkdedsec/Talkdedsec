@@ -120,7 +120,6 @@ function hero(theme, s) {
   @keyframes wipe { 0% { transform: translateX(0) scaleX(0) } 48%,52% { transform: translateX(0) scaleX(1) } 100% { transform: translateX(400px) scaleX(0) } }
   @keyframes track { from { opacity: 0; letter-spacing: 14px } to { opacity: 1; letter-spacing: 4.6px } }
   @keyframes grow { from { transform: scaleX(0) } to { transform: scaleX(1) } }
-  @keyframes rise { from { opacity: 0; transform: translateY(18px) } to { opacity: 1; transform: none } }
   @keyframes land { from { opacity: 0; transform: scale(.45) rotate(-38deg) } to { opacity: 1; transform: none } }
   @keyframes blink { 0%,46% { opacity: 1 } 47%,100% { opacity: 0 } }
 ${MASCOT_CSS}
@@ -128,7 +127,6 @@ ${MASCOT_CSS}
   .word { animation: show .01s .78s both }
   .eyebrow { animation: track 1.2s .1s ${ease} both }
   .rule { transform-origin: left; animation: grow 1.1s .7s ${ease} both }
-  .r { animation: rise .9s ${ease} both }
   .land { transform-origin: center; animation: land 1.3s .2s cubic-bezier(.34,1.56,.64,1) both }
   @keyframes sweep { 0% { transform: translateX(-170px); opacity: 0 } 22% { opacity: .5 } 100% { transform: translateX(580px); opacity: 0 } }
   .sw { animation: sweep 3.8s 2.2s ease-in-out infinite }
@@ -146,7 +144,6 @@ ${MASCOT_CSS}
 <rect class="box rule" x="96" y="254" width="560" height="2" fill="${c.accent}"/>
 <clipPath id="bc"><rect x="96" y="251" width="560" height="8"/></clipPath>
 <g clip-path="url(#bc)"><rect class="sw" x="96" y="251" width="150" height="8" fill="${c.text}" opacity="0"/></g>
-<g class="r" style="animation-delay:1.05s"><text x="96" y="308" font-family="${SANS}" font-size="21" fill="${c.muted}">${esc(s.sub1)}</text></g>
 <text x="96" y="${h - 36}" font-family="${MONO}" font-size="12" letter-spacing="1.6" fill="${c.faint}">${esc(s.foot)}</text>
 <rect x="${(96 + typed * cw).toFixed(1)}" y="${h - 46}" width="8" height="13" fill="${c.accent}" style="animation:blink 1.15s step-end infinite"/>
 </svg>`;
@@ -177,7 +174,6 @@ function rule(theme) {
 
 const HERO = {
   eyebrow: "INDEPENDENT SOFTWARE STUDIO",
-  sub1: "Software for Windows and the web.",
   foot: "talkdedsec.com",
 };
 

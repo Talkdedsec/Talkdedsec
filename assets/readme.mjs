@@ -72,7 +72,7 @@ const STACK = [
 
 // The cards carry their text inside the SVG; alt repeats it for screen readers and search. Rules stay decorative.
 const ALT = {
-  hero: "Talkdedsec, independent software studio: software for Windows and the web.",
+  hero: "Talkdedsec, independent software studio",
   "pil-desktop": "01 Desktop: Windows apps and local utilities",
   "pil-web": "02 Web: product sites and storefronts",
   "pil-systems": "03 Systems: licensing, releases and deploys",

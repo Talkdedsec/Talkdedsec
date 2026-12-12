@@ -1,4 +1,4 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/v1/hero-dark.svg"><img width="100%" src="assets/v1/hero-light.svg" alt="Talkdedsec, independent software studio: software for Windows and the web."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/v1/hero-dark.svg"><img width="100%" src="assets/v1/hero-light.svg" alt="Talkdedsec, independent software studio"></picture>
 
 <p align="center">
   <a href="https://talkdedsec.com">Site</a>
