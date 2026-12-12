@@ -20,7 +20,7 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/v1/h-featured-dark.svg"><img width="100%" src="assets/v1/h-featured-light.svg" alt="Featured"></picture>
 
 <p align="center">
-  <a href="https://github.com/Talkdedsec/tlk-sentinel"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v1/feat-sentinel-dark.svg"><img width="32.3%" src="assets/v1/feat-sentinel-light.svg" alt="tlk-sentinel: security engine that reads your logs and spots attacks"></picture></a>
+  <a href="https://github.com/Talkdedsec/tlk-hex"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v1/feat-hex-dark.svg"><img width="32.3%" src="assets/v1/feat-hex-light.svg" alt="tlk-hex: interactive disassembler for PE, ELF and raw binaries"></picture></a>
   <a href="https://github.com/Talkdedsec/tlk-visual"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v1/feat-visual-dark.svg"><img width="32.3%" src="assets/v1/feat-visual-light.svg" alt="Talkdedsec Visual: whole-screen colour engine for Windows"></picture></a>
   <a href="https://github.com/Talkdedsec/tlk-wymcmd"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v1/feat-wymcmd-dark.svg"><img width="32.3%" src="assets/v1/feat-wymcmd-light.svg" alt="Why My CMD Opened: finds what launched a console window"></picture></a>
 </p>
@@ -65,7 +65,7 @@
   <a href="https://github.com/Talkdedsec/termanim"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v1/oss/termanim-en-dark.svg"><img width="100%" src="assets/v1/oss/termanim-en-light.svg" alt="termanim: 77 ASCII animations for the terminal: loaders, text effects, scenes, physics, 3D models and audio. Rust library + CLI gallery."></picture></a>
 </p>
 
-<sub>Synced 12 Dec 2026 · public repositories only</sub>
+<sub>Synced 13 Dec 2026 · public repositories only</sub>
 <!-- OSS:END -->
 
 <p align="right"><a href="PROJECTS.md"><b>Full project index →</b></a></p>

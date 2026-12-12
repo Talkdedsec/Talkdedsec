@@ -187,7 +187,7 @@ const CARDS = {
   "cat-tools": { w: W2, h: 200, link: 1, big: "274", kicker: "browser", title: "Developer tools", lines: ["Hashing, base64, JWT, regex, subnet maths, encoding,", "text processing and data formats.", "Runs entirely in the browser."], meta: "TALKDEDSEC.COM/TOOLS" },
   "cat-games": { w: W2, h: 200, link: 1, big: "212", kicker: "browser", title: "Games", lines: ["Puzzle, strategy, reflex, memory and word games,", "plus larger terminal and sandbox titles."], meta: "TALKDEDSEC.COM/GAMES" },
 
-  "feat-sentinel": { w: W3, h: 224, link: 1, kicker: "security", title: "tlk-sentinel", lines: ["Reads your logs, spots the", "attack, bans the source and", "shows you what happened."], meta: "TYPESCRIPT · NODE · LINUX" },
+  "feat-hex": { w: W3, h: 224, link: 1, kicker: "disassembler", title: "tlk-hex", lines: ["Turns PE, ELF and raw", "binaries into readable", "assembly, with a graph view."], meta: "C# · .NET · X86 / X64" },
   "feat-visual": { w: W3, h: 224, link: 1, kicker: "windows", title: "Talkdedsec Visual", lines: ["Whole-screen colour engine", "written to the display gamma", "ramp. Brightness, contrast,", "gamma and night vision."], meta: "RUST · SLINT · WIN32" },
   "feat-wymcmd": { w: W3, h: 224, link: 1, kicker: "forensics", title: "Why My CMD Opened", lines: ["A console flashed and", "vanished. This says what", "started it, hours later."], meta: "C# · .NET 10 · ETW" },
 

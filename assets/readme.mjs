@@ -59,7 +59,7 @@ const CATALOGUE = [
 ];
 const PILLARS = ["pil-desktop", "pil-web", "pil-systems", "pil-interactive"];
 const FEATURED = [
-  ["feat-sentinel", "https://github.com/Talkdedsec/tlk-sentinel"],
+  ["feat-hex", "https://github.com/Talkdedsec/tlk-hex"],
   ["feat-visual", "https://github.com/Talkdedsec/tlk-visual"],
   ["feat-wymcmd", "https://github.com/Talkdedsec/tlk-wymcmd"],
 ];
@@ -78,7 +78,7 @@ const ALT = {
   "pil-systems": "03 Systems: licensing, releases and deploys",
   "pil-interactive": "04 Interactive: browser games, puzzles and sandbox titles",
   "h-featured": "Featured",
-  "feat-sentinel": "tlk-sentinel: security engine that reads your logs and spots attacks",
+  "feat-hex": "tlk-hex: interactive disassembler for PE, ELF and raw binaries",
   "feat-visual": "Talkdedsec Visual: whole-screen colour engine for Windows",
   "feat-wymcmd": "Why My CMD Opened: finds what launched a console window",
   "h-sites": "Sites",
