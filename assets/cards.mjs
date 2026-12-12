@@ -9,10 +9,10 @@ const SANS = "Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,
 const MONO = "ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace";
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 
-// Krom: logonun gümüşü vurgu, grafit zemin. accent kenar çizgisinin üstü, accent2 altı.
+// Marka yeşili (#B6FF00) vurgu, grafit zemin. accent kenar çizgisinin üstü, accent2 altı.
 const THEMES = {
-  light: { bg: "#FFFFFF", card: "#FCFCFD", line: "#E3E5E8", text: "#0B0C0E", muted: "#5E636A", faint: "#A2A7AE", ghost: "#F0F1F3", accent: "#30343A", accent2: "#A7ACB3", ring: "#30343A" },
-  dark: { bg: "#0D1117", card: "#11151B", line: "#252A32", text: "#F2F4F7", muted: "#9AA1AB", faint: "#5D646E", ghost: "#171C24", accent: "#E4E7EB", accent2: "#5F656D", ring: "#E4E7EB" },
+  light: { bg: "#FFFFFF", card: "#FCFCFD", line: "#E3E5E8", text: "#0B0C0E", muted: "#5E636A", faint: "#A2A7AE", ghost: "#F0F1F3", accent: "#4F7A00", accent2: "#B6FF00", ring: "#4F7A00" },
+  dark: { bg: "#0D1117", card: "#11151B", line: "#252A32", text: "#F2F4F7", muted: "#9AA1AB", faint: "#5D646E", ghost: "#171C24", accent: "#B6FF00", accent2: "#4F7A00", ring: "#B6FF00" },
 };
 const LOGO = "data:image/png;base64," + readFileSync(join(OUT, "logo.png")).toString("base64");
 
@@ -53,9 +53,7 @@ ${g}
 }
 
 function orbit(cx, cy, c) {
-  const rings = [[250, 64, 0.16], [330, 86, 0.1], [410, 108, 0.06]]
-    .map(([rx, ry, o], k) => `<ellipse cx="${cx}" cy="${cy}" rx="${rx}" ry="${ry}" transform="rotate(-13 ${cx} ${cy})" fill="none" stroke="${c.ring}" stroke-opacity="${o}" stroke-width="1.4" stroke-dasharray="${k ? "2 7" : "none"}"/>`).join("");
-  return `${rings}<image x="${cx - 150}" y="${cy - 150}" width="300" height="300" href="${LOGO}"/>`;
+  return `<image x="${cx - 150}" y="${cy - 150}" width="300" height="300" href="${LOGO}"/>`;
 }
 
 function hero(theme, s) {

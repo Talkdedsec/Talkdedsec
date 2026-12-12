@@ -123,11 +123,7 @@ ${t.nav.map(([n, h]) => `  <a href="${h}">${n}</a>`).join("\n  &nbsp;·&nbsp;\n"
 
 ${full("rule")}
 
-<img align="left" width="190" src="assets/logo.png" alt="Talkdedsec">
-
 ${t.intro.join("\n\n")}
-
-<br clear="left">
 
 ${grid(PILLARS, "24.3%")}
 
