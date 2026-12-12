@@ -14,10 +14,6 @@ const L = {
       ["Site", "https://talkdedsec.com/en"],
       ["Projects", "PROJECTS.md"],
     ],
-    intro: [
-      "Talkdedsec builds a Windows code editor, a catalogue of browser tools and games, and the licensing and deployment layer that keeps them running.",
-      "Everything ships as a product: installers, update channels, licence checks and a support inbox.",
-    ],
     ossFallback: "Nothing public yet. Repositories are opened one at a time.",
     index: "Full project index →",
     contact: [
@@ -37,10 +33,6 @@ const L = {
     nav: [
       ["Site", "https://talkdedsec.com"],
       ["Projeler", "PROJECTS.tr.md"],
-    ],
-    intro: [
-      "Talkdedsec bir Windows kod editörü, tarayıcıda çalışan araç ve oyun kataloğu ve bunları ayakta tutan lisans ile dağıtım katmanını geliştirir.",
-      "Hepsi ürün olarak çıkar: kurulum paketi, güncelleme kanalı, lisans kontrolü ve destek kutusu.",
     ],
     ossFallback: "Henüz public depo yok. Depolar tek tek açılıyor.",
     index: "Tüm proje dizini →",
@@ -121,8 +113,6 @@ ${t.nav.map(([n, h]) => `  <a href="${h}">${n}</a>`).join("\n  &nbsp;·&nbsp;\n"
 </p>
 
 ${full("rule")}
-
-${t.intro.join("\n\n")}
 
 ${grid(PILLARS, "24.3%")}
 

@@ -10,10 +10,6 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/v1/rule-dark.svg"><img width="100%" src="assets/v1/rule-light.svg" alt=""></picture>
 
-Talkdedsec builds a Windows code editor, a catalogue of browser tools and games, and the licensing and deployment layer that keeps them running.
-
-Everything ships as a product: installers, update channels, licence checks and a support inbox.
-
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/v1/pil-desktop-dark.svg"><img width="24.3%" src="assets/v1/pil-desktop-light.svg" alt="01 Desktop: Windows apps and local utilities"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/v1/pil-web-dark.svg"><img width="24.3%" src="assets/v1/pil-web-light.svg" alt="02 Web: product sites and storefronts"></picture>

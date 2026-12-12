@@ -10,10 +10,6 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/v1/rule-dark.svg"><img width="100%" src="assets/v1/rule-light.svg" alt=""></picture>
 
-Talkdedsec bir Windows kod editörü, tarayıcıda çalışan araç ve oyun kataloğu ve bunları ayakta tutan lisans ile dağıtım katmanını geliştirir.
-
-Hepsi ürün olarak çıkar: kurulum paketi, güncelleme kanalı, lisans kontrolü ve destek kutusu.
-
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/v1/pil-desktop-dark.svg"><img width="24.3%" src="assets/v1/pil-desktop-light.svg" alt="01 Desktop: Windows apps and local utilities"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/v1/pil-web-dark.svg"><img width="24.3%" src="assets/v1/pil-web-light.svg" alt="02 Web: product sites and storefronts"></picture>
