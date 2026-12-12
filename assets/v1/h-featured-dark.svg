@@ -1,6 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="56" viewBox="0 0 1280 56" role="img" aria-label="Featured">
 <rect width="1280" height="56" fill="#0D1117"/>
-<rect x="0" y="34" width="18" height="2" fill="#B6FF00"/>
+<style>
+  @keyframes dash { 0%,100% { transform: scaleX(1) } 50% { transform: scaleX(.45) } }
+  @keyframes line { 0% { transform: translateX(0); opacity: 0 } 10% { opacity: 1 } 60%,100% { transform: translateX(1280px); opacity: 0 } }
+  .dash { transform-box: fill-box; transform-origin: left; animation: dash 4s ease-in-out infinite }
+  .line { animation: line 7s ease-in-out infinite }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+</style>
+<rect class="dash" x="0" y="34" width="18" height="2" fill="#B6FF00"/>
 <text x="30" y="41" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" letter-spacing="3.4" fill="#F2F4F7">FEATURED</text>
 <rect x="119.6" y="35" width="1160.4" height="1" fill="#252A32"/>
+<rect class="line" x="119.6" y="35" width="90" height="1" fill="#B6FF00"/>
 </svg>

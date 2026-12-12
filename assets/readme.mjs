@@ -15,8 +15,8 @@ const L = {
       ["Projects", "PROJECTS.md"],
     ],
     intro: [
-      "I run a small studio and build everything listed here: a Windows code editor, a catalogue of browser tools and games, and the licensing and deployment layer that keeps them running.",
-      "Most of it ships as a product, not a demo: installers, update channels, licence checks and a support inbox.",
+      "Talkdedsec builds a Windows code editor, a catalogue of browser tools and games, and the licensing and deployment layer that keeps them running.",
+      "Everything ships as a product: installers, update channels, licence checks and a support inbox.",
     ],
     ossFallback: "Nothing public yet. Repositories are opened one at a time.",
     index: "Full project index →",
@@ -39,8 +39,8 @@ const L = {
       ["Projeler", "PROJECTS.tr.md"],
     ],
     intro: [
-      "Küçük bir stüdyo işletiyorum ve buradaki her şeyi ben yapıyorum: bir Windows kod editörü, tarayıcıda çalışan araç ve oyun kataloğu ve bunları ayakta tutan lisans ile dağıtım katmanı.",
-      "Çoğu demo olarak değil ürün olarak çıkıyor: kurulum paketi, güncelleme kanalı, lisans kontrolü ve destek kutusu var.",
+      "Talkdedsec bir Windows kod editörü, tarayıcıda çalışan araç ve oyun kataloğu ve bunları ayakta tutan lisans ile dağıtım katmanını geliştirir.",
+      "Hepsi ürün olarak çıkar: kurulum paketi, güncelleme kanalı, lisans kontrolü ve destek kutusu.",
     ],
     ossFallback: "Henüz public depo yok. Depolar tek tek açılıyor.",
     index: "Tüm proje dizini →",
@@ -80,7 +80,7 @@ const STACK = [
 
 // The cards carry their text inside the SVG; alt repeats it for screen readers and search. Rules stay decorative.
 const ALT = {
-  hero: "Talkdedsec, independent software studio: security and productivity tools, a code editor and web platforms, built and shipped by one person.",
+  hero: "Talkdedsec, independent software studio: software for Windows and the web.",
   "pil-desktop": "01 Desktop: Windows apps and local utilities",
   "pil-web": "02 Web: product sites and storefronts",
   "pil-systems": "03 Systems: licensing, releases and deploys",
@@ -162,7 +162,7 @@ ${t.contact.map(([n, h]) => `  <a href="${h}">${n}</a>`).join("\n  &nbsp;·&nbsp
 </p>
 
 <p align="center">
-  <img src="assets/logo.png" width="120" alt="">
+  ${pic("foot", "170")}
 </p>
 `;
 }

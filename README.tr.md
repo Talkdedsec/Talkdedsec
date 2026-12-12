@@ -1,4 +1,4 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/v1/hero-dark.svg"><img width="100%" src="assets/v1/hero-light.svg" alt="Talkdedsec, independent software studio: security and productivity tools, a code editor and web platforms, built and shipped by one person."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/v1/hero-dark.svg"><img width="100%" src="assets/v1/hero-light.svg" alt="Talkdedsec, independent software studio: software for Windows and the web."></picture>
 
 <p align="center">
   <a href="https://talkdedsec.com">Site</a>
@@ -10,9 +10,9 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/v1/rule-dark.svg"><img width="100%" src="assets/v1/rule-light.svg" alt=""></picture>
 
-Küçük bir stüdyo işletiyorum ve buradaki her şeyi ben yapıyorum: bir Windows kod editörü, tarayıcıda çalışan araç ve oyun kataloğu ve bunları ayakta tutan lisans ile dağıtım katmanı.
+Talkdedsec bir Windows kod editörü, tarayıcıda çalışan araç ve oyun kataloğu ve bunları ayakta tutan lisans ile dağıtım katmanını geliştirir.
 
-Çoğu demo olarak değil ürün olarak çıkıyor: kurulum paketi, güncelleme kanalı, lisans kontrolü ve destek kutusu var.
+Hepsi ürün olarak çıkar: kurulum paketi, güncelleme kanalı, lisans kontrolü ve destek kutusu.
 
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/v1/pil-desktop-dark.svg"><img width="24.3%" src="assets/v1/pil-desktop-light.svg" alt="01 Desktop: Windows apps and local utilities"></picture>
@@ -52,29 +52,29 @@ Küçük bir stüdyo işletiyorum ve buradaki her şeyi ben yapıyorum: bir Wind
 | Depo | Nedir | Teknoloji | İndirme | Güncelleme |
 |:--|:--|:--|--:|:--|
 | **[tlk-dpi](https://github.com/Talkdedsec/tlk-dpi)** | DPI bypass tool for Windows that splits TLS and HTTP handshakes, with a terminal UI | `Rust` `dpi` `dpi-bypass` | 4 | 12 Ara 2026 |
-| **[tlk-pass](https://github.com/Talkdedsec/tlk-pass)** | Web Crypto ile çalışan çevrimdışı şifre üreteci. Tek HTML dosyası, sıfır bağımlılık, sıfır ağ isteği. | `HTML` `JavaScript` | 1 | 12 Ara 2026 |
-| **[tlk-huntx](https://github.com/Talkdedsec/tlk-huntx)** · 1 ★ | Single-binary bug bounty engine: scope-gated recon, detection, deterministic verification, LLM-assisted triage. Detection-only. | `Go` `appsec` `attack-surface` | 38 | 12 Ara 2026 |
+| **[tlk-pass](https://github.com/Talkdedsec/tlk-pass)** | Web Crypto ile çalışan çevrimdışı şifre üreteci, tek HTML dosyası. | `HTML` `JavaScript` | 1 | 12 Ara 2026 |
+| **[tlk-huntx](https://github.com/Talkdedsec/tlk-huntx)** · 1 ★ | Tek dosyalık bug bounty motoru: kapsam denetimli keşif, tespit, deterministik doğrulama ve LLM destekli triyaj. | `Go` `appsec` `attack-surface` | 38 | 12 Ara 2026 |
 | **[tlk-hex](https://github.com/Talkdedsec/tlk-hex)** · 18 ★ | Interactive disassembler — static analysis / reverse engineering for x86/x64 PE, ELF and raw binaries | `C#` `csharp` `decompiler` | 231 | 12 Ara 2026 |
 | **[tlk-wymcmd](https://github.com/Talkdedsec/tlk-wymcmd)** · 59 ★ | O konsol penceresini neyin açtığını buluyor — zamanlanmış görev, servis, kayıt defteri anahtarı ya da tıklama — kapandıktan saatler sonra. | `C#` `.NET 10` `ETW` | 992 | 12 Ara 2026 |
 | **[termanim](https://github.com/Talkdedsec/termanim)** · 1 ★ | 77 ASCII animations for the terminal: loaders, text effects, scenes, physics, 3D models and audio. Rust library + CLI gallery. | `Rust` `animation` `ascii-art` | 2 | 12 Ara 2026 |
 | **[tlk-patrol](https://github.com/Talkdedsec/tlk-patrol)** | Third-person police patrol simulator in Godot 4: dispatch calls, traffic stops, PIT pursuits, ELS panel and a procedural city | `GDScript` `3d` `driving-game` | 38 | 12 Ara 2026 |
 | **[tlk-color](https://github.com/Talkdedsec/tlk-color)** · 1 ★ | Screen color and display tuner for Windows: gamma, temperature, NVIDIA vibrance, profiles, custom resolutions. | `C#` `color-calibration` `csharp` | 15 | 12 Ara 2026 |
 | **[tlk-see](https://github.com/Talkdedsec/tlk-see)** | TempleOS's oracle in your terminal and your browser - GodWord, scripture, songs and sprites, driven by your keystrokes | `Rust` `cli` `github-pages` | 20 | 12 Ara 2026 |
-| **[talkdedsec-code](https://github.com/Talkdedsec/talkdedsec-code)** | Telemetry-free code editor for Windows on the open-source VS Code core: Open VSX, five themes, Turkish UI and a native installer. | `TypeScript` `code-editor` `direct2d` | 6 | 12 Ara 2026 |
+| **[talkdedsec-code](https://github.com/Talkdedsec/talkdedsec-code)** | Açık kaynak VS Code çekirdeği üzerinde Windows kod editörü: Open VSX, beş tema, Türkçe arayüz ve kendi kurulumu. | `TypeScript` `code-editor` `direct2d` | 6 | 12 Ara 2026 |
 | **[tlk-pdf](https://github.com/Talkdedsec/tlk-pdf)** | Cihazında çalışan PDF düzenleyici: yazı, imza, form doldurma, vurgulama, birleştirme ve bölme. Tarayıcıda ya da Windows programı olarak. | `JavaScript` `pdf.js` `pdf-lib` `Electron` | 13 | 11 Ara 2026 |
 | **[tlk-ascii](https://github.com/Talkdedsec/tlk-ascii)** · 1 ★ | Image, video and text to glowing ASCII art, in your browser or as a Windows app. Palettes, runes, braille, blackletter titles; PNG, SVG, HTML and video export. English and Turkish. | `JavaScript` `ascii` `ascii-art` | 9 | 11 Ara 2026 |
 | **[tlk-save](https://github.com/Talkdedsec/tlk-save)** · 1 ★ | YouTube, TikTok, Instagram, X ve 1800'den fazla siteden video ve ses indirir. | `Rust` `react` `rust` | 4 | 11 Ara 2026 |
-| **[tlk-grid](https://github.com/Talkdedsec/tlk-grid)** | Window layout, zoom and overlays for games. Win32 and DWM only, no injection. | `Rust` `dwm` `gaming` | 2 | 11 Ara 2026 |
-| **[tlk-wsmf](https://github.com/Talkdedsec/tlk-wsmf)** | Finds out which Windows application steals your keyboard focus, and stops it. Tray program in Rust, no keyboard hook, English and Turkish. | `Rust` `egui` `focus-stealing` | 95 | 11 Ara 2026 |
-| **[tlk-tune](https://github.com/Talkdedsec/tlk-tune)** | Terminal music player for Windows. One executable, no ffmpeg, mouse and keyboard, album art, synced lyrics, ten-band EQ. | `Rust` `audio` `cli` | 33 | 11 Ara 2026 |
+| **[tlk-grid](https://github.com/Talkdedsec/tlk-grid)** | Oyunlar için pencere düzeni, yakınlaştırma ve katmanlar; Win32 ve DWM üzerinde. | `Rust` `dwm` `gaming` | 2 | 11 Ara 2026 |
+| **[tlk-wsmf](https://github.com/Talkdedsec/tlk-wsmf)** | Klavye odağını hangi Windows uygulamasının çaldığını bulur ve durdurur. Rust ile yazılmış tepsi programı, İngilizce ve Türkçe. | `Rust` `egui` `focus-stealing` | 95 | 11 Ara 2026 |
+| **[tlk-tune](https://github.com/Talkdedsec/tlk-tune)** | Windows için terminal müzik çalar. Tek çalıştırılabilir dosya, fare ve klavye, albüm kapağı, eşzamanlı şarkı sözü, on bantlı EQ. | `Rust` `audio` `cli` | 33 | 11 Ara 2026 |
 | **[scoop-tlk](https://github.com/Talkdedsec/scoop-tlk)** | Scoop bucket for the Talkdedsec Windows tools - wymcmd and tlk-visual. | `package-manager` `scoop` | — | 26 Kas 2026 |
 | **[talkdedsec-optimizer](https://github.com/Talkdedsec/talkdedsec-optimizer)** | Donanıma göre 114 performans, gizlilik ve temizlik ayarı sunan Windows optimizer; her biri tek tıkla geri alınır. | `TypeScript` `optimizer` `performance` | 20 | 11 Kas 2026 |
 | **[easy-calc](https://github.com/Talkdedsec/easy-calc)** | Percentage, discount, increase and VAT calculator. Mobile-friendly, private, English and Turkish. | `TypeScript` `calculator` `discount` | — | 29 Eki 2026 |
 | **[clipdeck](https://github.com/Talkdedsec/clipdeck)** · 1 ★ | Fast, encrypted clipboard history plus emoji, kaomoji and symbol picker for Windows — a replacement for Win+V and Win+. | `C#` `clipboard` `clipboard-history` | 17 | 29 Eki 2026 |
-| **[talk-graph](https://github.com/Talkdedsec/talk-graph)** | Single-file navigable architecture map generated from a codebase. No dependencies, no config, one HTML file out. | `JavaScript` `architecture` `cli` | — | 29 Eki 2026 |
+| **[talk-graph](https://github.com/Talkdedsec/talk-graph)** | Kod tabanından üretilen, gezilebilir mimari haritası; tek HTML dosyası olarak çıkar. | `JavaScript` `architecture` `cli` | — | 29 Eki 2026 |
 | **[tlk-truss](https://github.com/Talkdedsec/tlk-truss)** | Architecture diagrams bound to real code — text in, single-file HTML out, CI fails when the drawing drifts. | `JavaScript` `architecture` `ci` | — | 29 Eki 2026 |
 | **[tlk-sentinel](https://github.com/Talkdedsec/tlk-sentinel)** | Sunucu ve uygulama güvenlik motoru: loglardan saldırı tespiti, IP banlama, itibar ve anomali skoru, canlı panel. | `TypeScript` `Node` `SQLite` | — | 29 Eki 2026 |
-| **[tlk-visual](https://github.com/Talkdedsec/tlk-visual)** · 7 ★ | Windows için ekranın tamamını kapsayan renk motoru; doğrudan ekranın gama tablosuna yazıyor. Tek exe, sürücü yok, yönetici hakkı yok. | `Rust` `Slint` `Win32` | 265 | 29 Eki 2026 |
+| **[tlk-visual](https://github.com/Talkdedsec/tlk-visual)** · 7 ★ | Windows için ekranın tamamını kapsayan renk motoru; doğrudan ekranın gama tablosuna yazıyor. | `Rust` `Slint` `Win32` | 265 | 29 Eki 2026 |
 | **[tlk-html-viewer](https://github.com/Talkdedsec/tlk-html-viewer)** | HTML, CSS and JavaScript studio with live preview, selectable themes, console and local projects. | `TypeScript` `code-editor` `html` | — | 29 Eki 2026 |
 
 <sub>12 Ara 2026 tarihinde eşitlendi · yalnızca açık depolar</sub>
@@ -109,5 +109,5 @@ Küçük bir stüdyo işletiyorum ve buradaki her şeyi ben yapıyorum: bir Wind
 </p>
 
 <p align="center">
-  <img src="assets/logo.png" width="120" alt="">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/v1/foot-dark.svg"><img width="170" src="assets/v1/foot-light.svg" alt=""></picture>
 </p>
