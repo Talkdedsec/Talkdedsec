@@ -85,7 +85,6 @@ const ALT = {
   "pil-web": "02 Web: product sites and storefronts",
   "pil-systems": "03 Systems: licensing, releases and deploys",
   "pil-interactive": "04 Interactive: browser games, puzzles and sandbox titles",
-  metrics: "274 developer tools and 212 games in the browser catalogue",
   "h-featured": "Featured",
   "feat-sentinel": "tlk-sentinel: security engine that reads your logs and spots attacks",
   "feat-visual": "Talkdedsec Visual: whole-screen colour engine for Windows",
@@ -126,8 +125,6 @@ ${full("rule")}
 ${t.intro.join("\n\n")}
 
 ${grid(PILLARS, "24.3%")}
-
-${full("metrics")}
 
 ${full("h-featured")}
 

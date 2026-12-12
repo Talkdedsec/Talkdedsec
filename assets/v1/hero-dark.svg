@@ -28,7 +28,6 @@
   .land { transform-origin: center; animation: land 1.3s .2s cubic-bezier(.34,1.56,.64,1) both }
   @keyframes sweep { 0% { transform: translateX(-170px); opacity: 0 } 22% { opacity: .5 } 100% { transform: translateX(580px); opacity: 0 } }
   .sw { animation: sweep 3.8s 2.2s ease-in-out infinite }
-  @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
 </style>
 <rect width="1280" height="430" fill="#0D1117"/>
 <rect width="1280" height="430" fill="url(#wash)"/>

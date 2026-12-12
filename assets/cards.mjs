@@ -58,7 +58,6 @@ function card(theme, { w, h, kicker, title, lines, meta, big, link }, delay) {
   @keyframes nudge { 0%,70%,100% { transform: none } 82% { transform: translate(3px,-3px) } }
   .run { animation: run 5.5s ${(delay || 0).toFixed(1)}s cubic-bezier(.4,0,.2,1) infinite }
   .nudge { animation: nudge 5.5s ${(delay || 0).toFixed(1)}s ease-in-out infinite }
-  @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
 </style>
 <rect width="${w}" height="${h}" fill="${c.bg}"/>
 ${g}
@@ -96,7 +95,6 @@ function foot(theme) {
   return `<svg xmlns="http://www.w3.org/2000/svg" width="440" height="440" viewBox="0 0 440 440" role="img" aria-label="Talkdedsec">
 <style>
 ${MASCOT_CSS}
-  @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
 </style>
 <rect width="440" height="440" fill="${c.bg}"/>
 <g class="float">
@@ -134,7 +132,6 @@ ${MASCOT_CSS}
   .land { transform-origin: center; animation: land 1.3s .2s cubic-bezier(.34,1.56,.64,1) both }
   @keyframes sweep { 0% { transform: translateX(-170px); opacity: 0 } 22% { opacity: .5 } 100% { transform: translateX(580px); opacity: 0 } }
   .sw { animation: sweep 3.8s 2.2s ease-in-out infinite }
-  @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
 </style>
 <rect width="1280" height="${h}" fill="${c.bg}"/>
 <rect width="1280" height="${h}" fill="url(#wash)"/>
@@ -155,30 +152,6 @@ ${MASCOT_CSS}
 </svg>`;
 }
 
-function metrics(theme, items) {
-  const c = THEMES[theme];
-  const w = 1280, h = 172;
-  const colW = w / items.length;
-  let g = "";
-  items.forEach((it, i) => {
-    const x = colW * i + colW / 2;
-    if (i > 0) g += `<rect x="${(colW * i).toFixed(1)}" y="40" width="1" height="92" fill="${c.line}"/>`;
-    g += `<text x="${x.toFixed(1)}" y="96" text-anchor="middle" font-family="${SANS}" font-size="52" font-weight="300" letter-spacing="-2" fill="${c.text}" class="num" style="animation-delay:${(i * 0.18).toFixed(2)}s">${esc(it.v)}</text>`;
-    g += `<text x="${x.toFixed(1)}" y="122" text-anchor="middle" font-family="${MONO}" font-size="11" letter-spacing="2.6" fill="${c.muted}">${esc(it.k.toUpperCase())}</text>`;
-  });
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" role="img" aria-label="${esc(items.map((i) => `${i.v} ${i.k}`).join(", "))}">
-<rect width="${w}" height="${h}" fill="${c.bg}"/>
-<rect x="0" y="0" width="${w}" height="1" fill="${c.line}"/>
-<rect x="0" y="${h - 1}" width="${w}" height="1" fill="${c.line}"/>
-<style>
-  @keyframes num { 0% { opacity: 0; transform: translateY(16px) } 9%,92% { opacity: 1; transform: none } 100% { opacity: 0; transform: translateY(-10px) } }
-  .num { animation: num 9s cubic-bezier(.16,1,.3,1) infinite both }
-  @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
-</style>
-${g}
-</svg>`;
-}
-
 function heading(theme, text) {
   const c = THEMES[theme];
   const w = 1280, h = 56;
@@ -189,7 +162,6 @@ function heading(theme, text) {
   @keyframes line { 0% { transform: translateX(0); opacity: 0 } 10% { opacity: 1 } 60%,100% { transform: translateX(${w}px); opacity: 0 } }
   .dash { transform-box: fill-box; transform-origin: left; animation: dash 4s ease-in-out infinite }
   .line { animation: line 7s ease-in-out infinite }
-  @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
 </style>
 <rect class="dash" x="0" y="34" width="18" height="2" fill="${c.accent}"/>
 <text x="30" y="41" font-family="${MONO}" font-size="12.5" letter-spacing="3.4" fill="${c.text}">${esc(text.toUpperCase())}</text>
@@ -208,11 +180,6 @@ const HERO = {
   sub1: "Software for Windows and the web.",
   foot: "talkdedsec.com",
 };
-
-const METRICS = [
-  { v: "274", k: "dev tools" },
-  { v: "212", k: "games" },
-];
 
 const W2 = 636, W3 = 418;
 
@@ -241,7 +208,6 @@ mkdirSync(dir, { recursive: true });
 for (const theme of ["light", "dark"]) {
   writeFileSync(join(dir, `hero-${theme}.svg`), hero(theme, HERO));
   writeFileSync(join(dir, `foot-${theme}.svg`), foot(theme));
-  writeFileSync(join(dir, `metrics-${theme}.svg`), metrics(theme, METRICS));
   writeFileSync(join(dir, `rule-${theme}.svg`), rule(theme));
   // Yan yana kartlarda ışık sırayla aksın diye her karta sırasına göre gecikme verilir.
   Object.entries(CARDS).forEach(([name, spec], i) => writeFileSync(join(dir, `${name}-${theme}.svg`), card(theme, spec, (i % 4) * 0.45)));

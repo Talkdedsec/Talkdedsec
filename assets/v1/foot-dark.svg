@@ -9,7 +9,6 @@
   .aura { animation: show 1.6s 1s both }
   .float { animation: float 6s 1.5s ease-in-out infinite }
   .lid { transform-origin: center; transform: scaleY(0); animation: wink 5.2s 2.4s ease-in-out infinite }
-  @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
 </style>
 <rect width="440" height="440" fill="#0D1117"/>
 <g class="float">

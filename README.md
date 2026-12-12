@@ -21,8 +21,6 @@ Everything ships as a product: installers, update channels, licence checks and a
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/v1/pil-interactive-dark.svg"><img width="24.3%" src="assets/v1/pil-interactive-light.svg" alt="04 Interactive: browser games, puzzles and sandbox titles"></picture>
 </p>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/v1/metrics-dark.svg"><img width="100%" src="assets/v1/metrics-light.svg" alt="274 developer tools and 212 games in the browser catalogue"></picture>
-
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/v1/h-featured-dark.svg"><img width="100%" src="assets/v1/h-featured-light.svg" alt="Featured"></picture>
 
 <p align="center">
