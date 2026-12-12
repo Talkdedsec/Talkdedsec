@@ -9,7 +9,7 @@ const TOKEN = process.env.GITHUB_TOKEN;
 const ISSUE_REPO = process.env.AUDIT_ISSUE_REPO || `${USER}/${USER}`;
 const ISSUE_TITLE = "Repository audit";
 const LEGACY_TITLES = ["Repo denetimi"];
-const COMMIT_EMAIL = process.env.COMMIT_EMAIL || "talkdedsec@pm.me";
+const COMMIT_EMAIL = process.env.COMMIT_EMAIL || "292909750+Talkdedsec@users.noreply.github.com";
 const DRY_RUN = process.env.AUDIT_DRY_RUN === "1";
 
 const MIN_TOPICS = 5;
