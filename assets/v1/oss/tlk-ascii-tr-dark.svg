@@ -15,6 +15,6 @@
 <text x="30" y="72" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" letter-spacing="1" fill="#5D646E"><tspan fill="#B6FF00">★</tspan> 1</text>
 <text x="340" y="43" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" fill="#9AA1AB">Image, video and text to glowing ASCII art, in your browser or as a Windows app.</text>
 <text x="340" y="68" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" fill="#9AA1AB">Palettes, runes, braille, blackletter titles; PNG, SVG, HTML and video export. English…</text>
-<text x="1196" y="57" text-anchor="end" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" font-weight="300" letter-spacing="-.5" fill="#F2F4F7"><tspan font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="15" fill="#B6FF00">↓ </tspan>9</text>
+<text x="1196" y="57" text-anchor="end" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" font-weight="300" letter-spacing="-.5" fill="#F2F4F7"><tspan font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="15" fill="#B6FF00">↓ </tspan>11</text>
 <text class="nudge" x="1244" y="56" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" fill="#5D646E">↗</text>
 </svg>
