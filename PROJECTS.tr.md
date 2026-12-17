@@ -54,7 +54,7 @@ Depolar tek tek açılıyor. Bu tablo her gün GitHub API'sinden yeniden üretil
   <a href="https://github.com/Talkdedsec/termanim"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v1/oss/termanim-tr-dark.svg"><img width="100%" src="assets/v1/oss/termanim-tr-light.svg" alt="termanim: 77 ASCII animations for the terminal: loaders, text effects, scenes, physics, 3D models and audio. Rust library + CLI gallery."></picture></a>
 </p>
 
-<sub>16 Ara 2026 tarihinde eşitlendi · yalnızca açık depolar</sub>
+<sub>17 Ara 2026 tarihinde eşitlendi · yalnızca açık depolar</sub>
 <!-- OSS:END -->
 
 Hepsinde İngilizce ve Türkçe README, bir güvenlik politikası ve CI var.
