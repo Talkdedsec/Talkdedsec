@@ -12,9 +12,9 @@
 <rect class="pass" x="-140" y="95" width="140" height="1" fill="#4F7A00" opacity="0"/>
 <rect class="tick" x="4" y="30" width="3" height="36" rx="1.5" fill="#4F7A00"/>
 <text x="30" y="48" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="24" font-weight="700" letter-spacing="-.3" fill="#0B0C0E">tlk-visual</text>
-<text x="30" y="72" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" letter-spacing="1" fill="#A2A7AE"><tspan fill="#4F7A00">★</tspan> 7</text>
+<text x="30" y="72" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" letter-spacing="1" fill="#A2A7AE"><tspan fill="#4F7A00">★</tspan> 6</text>
 <text x="340" y="43" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" fill="#5E636A">Windows için ekranın tamamını kapsayan renk motoru; doğrudan ekranın gama tablosuna</text>
 <text x="340" y="68" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" fill="#5E636A">yazıyor.</text>
-<text x="1196" y="57" text-anchor="end" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" font-weight="300" letter-spacing="-.5" fill="#0B0C0E"><tspan font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="15" fill="#4F7A00">↓ </tspan>282</text>
+<text x="1196" y="57" text-anchor="end" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" font-weight="300" letter-spacing="-.5" fill="#0B0C0E"><tspan font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="15" fill="#4F7A00">↓ </tspan>283</text>
 <text class="nudge" x="1244" y="56" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" fill="#A2A7AE">↗</text>
 </svg>
