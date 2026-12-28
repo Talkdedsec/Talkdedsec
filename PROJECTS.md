@@ -33,6 +33,7 @@ Repositories are opened one at a time. This table is rebuilt daily from the GitH
 
 <!-- OSS:START -->
 <p>
+  <a href="https://github.com/Talkdedsec/seesent"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v1/oss/seesent-en-dark.svg"><img width="100%" src="assets/v1/oss/seesent-en-light.svg" alt="seesent: See what the apps on your Windows PC send, and where it goes."></picture></a>
   <a href="https://github.com/Talkdedsec/scoop-tlk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v1/oss/scoop-tlk-en-dark.svg"><img width="100%" src="assets/v1/oss/scoop-tlk-en-light.svg" alt="scoop-tlk: Scoop bucket for the Talkdedsec Windows tools - wymcmd and tlk-visual."></picture></a>
   <a href="https://github.com/Talkdedsec/tlk-wymcmd"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v1/oss/tlk-wymcmd-en-dark.svg"><img width="100%" src="assets/v1/oss/tlk-wymcmd-en-light.svg" alt="tlk-wymcmd: Finds out what launched that console window — scheduled task, service, registry key or click — hours after it closed."></picture></a>
   <a href="https://github.com/Talkdedsec/talkdedsec-code"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v1/oss/talkdedsec-code-en-dark.svg"><img width="100%" src="assets/v1/oss/talkdedsec-code-en-light.svg" alt="talkdedsec-code: Code editor for Windows on the open-source VS Code core: Open VSX, five themes, Turkish UI and a native installer."></picture></a>
@@ -54,7 +55,7 @@ Repositories are opened one at a time. This table is rebuilt daily from the GitH
   <a href="https://github.com/Talkdedsec/termanim"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v1/oss/termanim-en-dark.svg"><img width="100%" src="assets/v1/oss/termanim-en-light.svg" alt="termanim: 77 ASCII animations for the terminal: loaders, text effects, scenes, physics, 3D models and audio. Rust library + CLI gallery."></picture></a>
 </p>
 
-<sub>Synced 27 Dec 2026 · public repositories only</sub>
+<sub>Synced 28 Dec 2026 · public repositories only</sub>
 <!-- OSS:END -->
 
 Each of them ships a README in English and Turkish, a security policy and CI.
