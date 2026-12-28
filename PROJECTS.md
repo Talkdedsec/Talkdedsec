@@ -8,22 +8,11 @@ Everything currently published under the Talkdedsec name. Work that is not publi
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/v1/rule-dark.svg"><img width="100%" src="assets/v1/rule-light.svg" alt=""></picture>
 
-## Sites
+## Site
 
 | Site | What it is | Stack |
 |:--|:--|:--|
-| [talkdedsec.com](https://talkdedsec.com/en) | Studio site: tools, games, portfolio, blog, writeups. Bilingual. | Next.js |
-| [projects.talkdedsec.com](https://projects.talkdedsec.com) | Portfolio in a desktop-OS interface. | TypeScript |
-| [ornek.talkdedsec.com](https://ornek.talkdedsec.com) | Demos of the site templates I sell. | Next.js |
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/v1/rule-dark.svg"><img width="100%" src="assets/v1/rule-light.svg" alt=""></picture>
-
-## Catalogue
-
-| | Count | Where |
-|:--|--:|:--|
-| Developer tools | 274 | [talkdedsec.com/tools](https://talkdedsec.com/tools) |
-| Games | 212 | [talkdedsec.com/games](https://talkdedsec.com/games) |
+| [talkdedsec.com](https://talkdedsec.com/en/) | Studio site: programs, browser tools, games and articles. Bilingual. | Next.js |
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/v1/rule-dark.svg"><img width="100%" src="assets/v1/rule-light.svg" alt=""></picture>
 
@@ -33,8 +22,9 @@ Repositories are opened one at a time. This table is rebuilt daily from the GitH
 
 <!-- OSS:START -->
 <p>
+  <a href="https://github.com/Talkdedsec/coolcurve"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v1/oss/coolcurve-en-dark.svg"><img width="100%" src="assets/v1/oss/coolcurve-en-light.svg" alt="coolcurve: Fan control for Windows laptops: quiet, balanced and cool presets, or draw your own fan curve"></picture></a>
+  <a href="https://github.com/Talkdedsec/scoop-tlk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v1/oss/scoop-tlk-en-dark.svg"><img width="100%" src="assets/v1/oss/scoop-tlk-en-light.svg" alt="scoop-tlk: Install and update the Talkdedsec Windows tools with one Scoop command."></picture></a>
   <a href="https://github.com/Talkdedsec/seesent"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v1/oss/seesent-en-dark.svg"><img width="100%" src="assets/v1/oss/seesent-en-light.svg" alt="seesent: See what the apps on your Windows PC send, and where it goes."></picture></a>
-  <a href="https://github.com/Talkdedsec/scoop-tlk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v1/oss/scoop-tlk-en-dark.svg"><img width="100%" src="assets/v1/oss/scoop-tlk-en-light.svg" alt="scoop-tlk: Scoop bucket for the Talkdedsec Windows tools - wymcmd and tlk-visual."></picture></a>
   <a href="https://github.com/Talkdedsec/tlk-wymcmd"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v1/oss/tlk-wymcmd-en-dark.svg"><img width="100%" src="assets/v1/oss/tlk-wymcmd-en-light.svg" alt="tlk-wymcmd: Finds out what launched that console window — scheduled task, service, registry key or click — hours after it closed."></picture></a>
   <a href="https://github.com/Talkdedsec/talkdedsec-code"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v1/oss/talkdedsec-code-en-dark.svg"><img width="100%" src="assets/v1/oss/talkdedsec-code-en-light.svg" alt="talkdedsec-code: Code editor for Windows on the open-source VS Code core: Open VSX, five themes, Turkish UI and a native installer."></picture></a>
   <a href="https://github.com/Talkdedsec/tlk-see"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v1/oss/tlk-see-en-dark.svg"><img width="100%" src="assets/v1/oss/tlk-see-en-light.svg" alt="tlk-see: TempleOS's oracle in your terminal and your browser - GodWord, scripture, songs and sprites, driven by your keystrokes"></picture></a>

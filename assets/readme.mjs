@@ -11,18 +11,16 @@ const L = {
     other: ["README.tr.md", "Türkçe"],
     projects: "PROJECTS.md",
     nav: [
-      ["Site", "https://talkdedsec.com/en"],
+      ["Site", "https://talkdedsec.com/en/"],
       ["Projects", "PROJECTS.md"],
     ],
     ossFallback: "Nothing public yet. Repositories are opened one at a time.",
     index: "Full project index →",
     contact: [
-      ["Contact", "https://talkdedsec.com/contact"],
-      ["Tools", "https://talkdedsec.com/tools"],
-      ["Games", "https://talkdedsec.com/games"],
-      ["Editor releases", "https://github.com/talkdedseccode"],
-      ["Blog", "https://talkdedsec.com/blog"],
-      ["Writeups", "https://talkdedsec.com/writeups"],
+      ["Contact", "https://talkdedsec.com/en/iletisim/"],
+      ["Tools", "https://talkdedsec.com/en/araclar/"],
+      ["Games", "https://talkdedsec.com/en/oyunlar/"],
+      ["Articles", "https://talkdedsec.com/en/yazilar/"],
     ],
   },
   tr: {
@@ -36,31 +34,13 @@ const L = {
     ossFallback: "Henüz public depo yok. Depolar tek tek açılıyor.",
     index: "Tüm proje dizini →",
     contact: [
-      ["İletişim", "https://talkdedsec.com/contact"],
-      ["Araçlar", "https://talkdedsec.com/tools"],
-      ["Oyunlar", "https://talkdedsec.com/games"],
-      ["Editör sürümleri", "https://github.com/talkdedseccode"],
-      ["Blog", "https://talkdedsec.com/blog"],
-      ["Writeup", "https://talkdedsec.com/writeups"],
+      ["İletişim", "https://talkdedsec.com/iletisim/"],
+      ["Araçlar", "https://talkdedsec.com/araclar/"],
+      ["Oyunlar", "https://talkdedsec.com/oyunlar/"],
+      ["Yazılar", "https://talkdedsec.com/yazilar/"],
     ],
   },
 };
-
-const SITES = [
-  ["site-main", "https://talkdedsec.com/en"],
-  ["site-projects", "https://projects.talkdedsec.com"],
-  ["site-ornek", "https://ornek.talkdedsec.com"],
-];
-const CATALOGUE = [
-  ["cat-tools", "https://talkdedsec.com/tools"],
-  ["cat-games", "https://talkdedsec.com/games"],
-];
-const PILLARS = ["pil-desktop", "pil-web", "pil-systems", "pil-interactive"];
-const FEATURED = [
-  ["feat-hex", "https://github.com/Talkdedsec/tlk-hex"],
-  ["feat-visual", "https://github.com/Talkdedsec/tlk-visual"],
-  ["feat-wymcmd", "https://github.com/Talkdedsec/tlk-wymcmd"],
-];
 
 const STACK = [
   ["TypeScript", "JavaScript", "Rust", "C#", "Go", "Python", "Lua", "PowerShell", "SQL"],
@@ -71,21 +51,7 @@ const STACK = [
 // The cards carry their text inside the SVG; alt repeats it for screen readers and search. Rules stay decorative.
 const ALT = {
   hero: "Talkdedsec, independent software studio",
-  "pil-desktop": "01 Desktop: Windows apps and local utilities",
-  "pil-web": "02 Web: product sites and storefronts",
-  "pil-systems": "03 Systems: licensing, releases and deploys",
-  "pil-interactive": "04 Interactive: browser games, puzzles and sandbox titles",
   "h-featured": "Featured",
-  "feat-hex": "tlk-hex: interactive disassembler for PE, ELF and raw binaries",
-  "feat-visual": "Talkdedsec Visual: whole-screen colour engine for Windows",
-  "feat-wymcmd": "Why My CMD Opened: finds what launched a console window",
-  "h-sites": "Sites",
-  "site-main": "talkdedsec.com: tools, games, portfolio, notes and CTF writeups",
-  "site-projects": "projects.talkdedsec.com: portfolio in a desktop-OS interface",
-  "site-ornek": "ornek.talkdedsec.com: live demos of site templates",
-  "h-catalogue": "Catalogue",
-  "cat-tools": "274 browser developer tools",
-  "cat-games": "212 browser games",
   "h-oss": "Open source",
   "h-stack": "Stack",
 };
@@ -94,9 +60,6 @@ function pic(name, width, href) {
   const img = `<picture><source media="(prefers-color-scheme: dark)" srcset="assets/${DIR}/${name}-dark.svg"><img width="${width}" src="assets/${DIR}/${name}-light.svg" alt="${ALT[name] ?? ""}"></picture>`;
   return href ? `<a href="${href}">${img}</a>` : img;
 }
-
-const grid = (items, width) =>
-  `<p align="center">\n${items.map((i) => "  " + (Array.isArray(i) ? pic(i[0], width, i[1]) : pic(i, width))).join("\n")}\n</p>`;
 
 function build(lang) {
   const t = L[lang];
@@ -110,23 +73,7 @@ ${t.nav.map(([n, h]) => `  <a href="${h}">${n}</a>`).join("\n  &nbsp;·&nbsp;\n"
   <a href="${t.other[0]}"><b>${t.other[1]}</b></a>
 </p>
 
-${full("rule")}
-
-${grid(PILLARS, "24.3%")}
-
 ${full("h-featured")}
-
-${grid(FEATURED, "32.3%")}
-
-${full("h-sites")}
-
-${grid(SITES, "32.3%")}
-
-${full("h-catalogue")}
-
-${grid(CATALOGUE, "49%")}
-
-${full("h-oss")}
 
 <!-- OSS:START -->
 ${t.ossFallback}

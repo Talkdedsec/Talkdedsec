@@ -8,22 +8,11 @@ Talkdedsec adı altında şu an yayında olan her şey. Herkese açık olmayan i
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/v1/rule-dark.svg"><img width="100%" src="assets/v1/rule-light.svg" alt=""></picture>
 
-## Siteler
+## Site
 
 | Site | Nedir | Teknoloji |
 |:--|:--|:--|
-| [talkdedsec.com](https://talkdedsec.com) | Stüdyo sitesi: araçlar, oyunlar, portfolyo, blog, writeup. İki dilli. | Next.js |
-| [projects.talkdedsec.com](https://projects.talkdedsec.com) | Masaüstü-OS arayüzünde portfolyo. | TypeScript |
-| [ornek.talkdedsec.com](https://ornek.talkdedsec.com) | Sattığım site şablonlarının demoları. | Next.js |
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/v1/rule-dark.svg"><img width="100%" src="assets/v1/rule-light.svg" alt=""></picture>
-
-## Katalog
-
-| | Adet | Nerede |
-|:--|--:|:--|
-| Geliştirici araçları | 274 | [talkdedsec.com/tools](https://talkdedsec.com/tools) |
-| Oyunlar | 212 | [talkdedsec.com/games](https://talkdedsec.com/games) |
+| [talkdedsec.com](https://talkdedsec.com) | Stüdyo sitesi: programlar, tarayıcı araçları, oyunlar ve yazılar. İki dilli. | Next.js |
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/v1/rule-dark.svg"><img width="100%" src="assets/v1/rule-light.svg" alt=""></picture>
 
@@ -33,8 +22,9 @@ Depolar tek tek açılıyor. Bu tablo her gün GitHub API'sinden yeniden üretil
 
 <!-- OSS:START -->
 <p>
+  <a href="https://github.com/Talkdedsec/coolcurve"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v1/oss/coolcurve-tr-dark.svg"><img width="100%" src="assets/v1/oss/coolcurve-tr-light.svg" alt="coolcurve: Fan control for Windows laptops: quiet, balanced and cool presets, or draw your own fan curve"></picture></a>
+  <a href="https://github.com/Talkdedsec/scoop-tlk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v1/oss/scoop-tlk-tr-dark.svg"><img width="100%" src="assets/v1/oss/scoop-tlk-tr-light.svg" alt="scoop-tlk: Talkdedsec Windows araçlarını tek Scoop komutuyla kurar ve günceller."></picture></a>
   <a href="https://github.com/Talkdedsec/seesent"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v1/oss/seesent-tr-dark.svg"><img width="100%" src="assets/v1/oss/seesent-tr-light.svg" alt="seesent: See what the apps on your Windows PC send, and where it goes."></picture></a>
-  <a href="https://github.com/Talkdedsec/scoop-tlk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v1/oss/scoop-tlk-tr-dark.svg"><img width="100%" src="assets/v1/oss/scoop-tlk-tr-light.svg" alt="scoop-tlk: Scoop bucket for the Talkdedsec Windows tools - wymcmd and tlk-visual."></picture></a>
   <a href="https://github.com/Talkdedsec/tlk-wymcmd"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v1/oss/tlk-wymcmd-tr-dark.svg"><img width="100%" src="assets/v1/oss/tlk-wymcmd-tr-light.svg" alt="tlk-wymcmd: O konsol penceresini neyin açtığını buluyor — zamanlanmış görev, servis, kayıt defteri anahtarı ya da tıklama — kapandıktan saatler sonra."></picture></a>
   <a href="https://github.com/Talkdedsec/talkdedsec-code"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v1/oss/talkdedsec-code-tr-dark.svg"><img width="100%" src="assets/v1/oss/talkdedsec-code-tr-light.svg" alt="talkdedsec-code: Açık kaynak VS Code çekirdeği üzerinde Windows kod editörü: Open VSX, beş tema, Türkçe arayüz ve kendi kurulumu."></picture></a>
   <a href="https://github.com/Talkdedsec/tlk-see"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v1/oss/tlk-see-tr-dark.svg"><img width="100%" src="assets/v1/oss/tlk-see-tr-light.svg" alt="tlk-see: TempleOS's oracle in your terminal and your browser - GodWord, scripture, songs and sprites, driven by your keystrokes"></picture></a>

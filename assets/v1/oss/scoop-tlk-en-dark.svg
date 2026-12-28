@@ -11,9 +11,10 @@
 <rect x="0" y="95" width="1280" height="1" fill="#252A32"/>
 <rect class="pass" x="-140" y="95" width="140" height="1" fill="#B6FF00" opacity="0"/>
 <rect class="tick" x="4" y="30" width="3" height="36" rx="1.5" fill="#B6FF00"/>
-<text x="30" y="56" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="24" font-weight="700" letter-spacing="-.3" fill="#F2F4F7">scoop-tlk</text>
+<text x="30" y="56" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="28" font-weight="700" letter-spacing="-.3" fill="#F2F4F7">scoop-tlk</text>
 
-<text x="340" y="55" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" fill="#9AA1AB">Scoop bucket for the Talkdedsec Windows tools - wymcmd and tlk-visual.</text>
+<text x="360" y="43" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="22" fill="#B4BBC5">Install and update the Talkdedsec Windows tools with one Scoop</text>
+<text x="360" y="72" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="22" fill="#B4BBC5">command.</text>
 
-<text class="nudge" x="1244" y="56" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" fill="#5D646E">↗</text>
+<text class="nudge" x="1244" y="56" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" fill="#8A929D">↗</text>
 </svg>

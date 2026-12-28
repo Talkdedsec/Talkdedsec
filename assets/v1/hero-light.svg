@@ -39,12 +39,12 @@
 </g>
 <rect x="0" y="0" width="1280" height="1" fill="#E3E5E8"/>
 <rect x="0" y="429" width="1280" height="1" fill="#E3E5E8"/>
-<text class="eyebrow" x="96" y="126" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" letter-spacing="4.6" fill="#4F7A00">INDEPENDENT SOFTWARE STUDIO</text>
+<text class="eyebrow" x="96" y="126" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="18" letter-spacing="4.6" fill="#4F7A00">INDEPENDENT SOFTWARE STUDIO</text>
 <g class="word"><text x="93" y="228" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="94" font-weight="300" letter-spacing="-3.8" fill="#0B0C0E">Talkdedsec</text></g>
 <rect class="box wipe" x="90" y="148" width="400" height="100" fill="#B6FF00"/>
 <rect class="box rule" x="96" y="254" width="560" height="2" fill="#4F7A00"/>
 <clipPath id="bc"><rect x="96" y="251" width="560" height="8"/></clipPath>
 <g clip-path="url(#bc)"><rect class="sw" x="96" y="251" width="150" height="8" fill="#0B0C0E" opacity="0"/></g>
-<text x="96" y="394" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" letter-spacing="1.6" fill="#A2A7AE">talkdedsec.com</text>
-<rect x="220.6" y="384" width="8" height="13" fill="#4F7A00" style="animation:blink 1.15s step-end infinite"/>
+<text x="96" y="394" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="18" letter-spacing="1.6" fill="#6E747C">talkdedsec.com</text>
+<rect x="269.6" y="380" width="10" height="17" fill="#4F7A00" style="animation:blink 1.15s step-end infinite"/>
 </svg>

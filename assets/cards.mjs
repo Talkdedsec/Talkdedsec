@@ -11,17 +11,17 @@ const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replac
 
 // Marka yeşili (#B6FF00) vurgu, grafit zemin. accent kenar çizgisinin üstü, accent2 altı.
 const THEMES = {
-  light: { bg: "#FFFFFF", card: "#FCFCFD", line: "#E3E5E8", text: "#0B0C0E", muted: "#5E636A", faint: "#A2A7AE", ghost: "#F0F1F3", accent: "#4F7A00", accent2: "#B6FF00", ring: "#4F7A00" },
-  dark: { bg: "#0D1117", card: "#11151B", line: "#252A32", text: "#F2F4F7", muted: "#9AA1AB", faint: "#5D646E", ghost: "#171C24", accent: "#B6FF00", accent2: "#4F7A00", ring: "#B6FF00" },
+  light: { bg: "#FFFFFF", card: "#FCFCFD", line: "#E3E5E8", text: "#0B0C0E", muted: "#4B5057", faint: "#6E747C", ghost: "#F0F1F3", accent: "#4F7A00", accent2: "#B6FF00", ring: "#4F7A00" },
+  dark: { bg: "#0D1117", card: "#11151B", line: "#252A32", text: "#F2F4F7", muted: "#B4BBC5", faint: "#8A929D", ghost: "#171C24", accent: "#B6FF00", accent2: "#4F7A00", ring: "#B6FF00" },
 };
 const BRAND = "#B6FF00";
 // Logonun 59x32 karakterlik dökümü; logo.png değişirse yeniden üretilmeli.
 const ASTAR = ["", "", "", "                            :", "                           :+:", "                          :+++::", "                         :++++++:", "                        :++++++++:", "                      ::++++++++++:       ::        ::::", "                     :+++++++++++++: :                :+:", "                    :+++++++++++++++:                :+:", "                   :+:++++++::+++++++:              :+:", "         ::::::::::+: :++++:  :+++++++:::::::::::  :::", "     ::::++++++++++:   :++:    :+++++++++++++++++:::", "       :++++++++++:     ::     :++++++++++++++++::", "        ::++++++++:     ::     :++++++++++++++::", "          ::++++++:     ::     :++++++++++++::", "            :++++++:   :+:     :++++++++++::", "          :  ::++++:  :+++:  ::+++++++++::", "        :      :++++::+++++::++++++++++:", "      :       :+++++++++++++++++++++++++:", "    ::       :+++++++++++++++++++++++++++:", "   :+:       :+++++++++++++++++++++++++++:", "  :++:      :++++++++++++::::::+++++++++++:", "  ::++::::::++++++++++:::      :::++++++++:", "    :::::  :++++++::::            ::::+++++:", "           :+++:::                    :::+++:", "          :::::                          ::::", "          :                                 ::", "", "", ""];
 const LOGO = "data:image/png;base64," + readFileSync(join(OUT, "logo.png")).toString("base64");
 
-function card(theme, { w, h, kicker, title, lines, meta, big, link }, delay) {
+export function card(theme, { w, h, kicker, title, lines, meta, big, link, dl }, delay) {
   const c = THEMES[theme];
-  const pad = 28;
+  const pad = 26;
   let g = `<rect x=".75" y=".75" width="${w - 1.5}" height="${h - 1.5}" rx="8" fill="${c.card}" stroke="${c.line}" stroke-width="1.5"/>`;
   g += `<path d="M9 1 H2.5 A1.5 1.5 0 0 0 1 2.5 V${h - 2.5} A1.5 1.5 0 0 0 2.5 ${h - 1} H9 Z" fill="url(#edge)"/>`;
   g += `<g clip-path="url(#bar)"><rect class="run" x="1" y="-70" width="8" height="70" fill="url(#glow)"/></g>`;
@@ -32,20 +32,23 @@ function card(theme, { w, h, kicker, title, lines, meta, big, link }, delay) {
 
   let y = pad + 13;
   if (kicker) {
-    g += `<text x="${pad}" y="${y}" font-family="${MONO}" font-size="10.5" letter-spacing="2.6" fill="${c.accent}">${esc(kicker.toUpperCase())}</text>`;
-    y += 33;
+    g += `<text x="${pad}" y="${y}" font-family="${MONO}" font-size="14" letter-spacing="2.2" fill="${c.accent}">${esc(kicker.toUpperCase())}</text>`;
+    y += 36;
   }
-  g += `<text x="${pad}" y="${y + 7}" font-family="${SANS}" font-size="22" font-weight="500" letter-spacing="-.35" fill="${c.text}">${esc(title)}</text>`;
+  g += `<text x="${pad}" y="${y + 7}" font-family="${SANS}" font-size="27" font-weight="600" letter-spacing="-.4" fill="${c.text}">${esc(title)}</text>`;
   if (link) {
-    g += `<text x="${w - pad}" y="${pad + 13}" text-anchor="end" font-family="${SANS}" font-size="15" fill="${c.faint}" class="nudge">↗</text>`;
+    g += `<text x="${w - pad}" y="${pad + 13}" text-anchor="end" font-family="${SANS}" font-size="19" fill="${c.faint}" class="nudge">↗</text>`;
   }
-  y += 37;
+  y += 41;
   lines.forEach((ln) => {
-    g += `<text x="${pad}" y="${y}" font-family="${SANS}" font-size="14.5" fill="${c.muted}">${esc(ln)}</text>`;
-    y += 22;
+    g += `<text x="${pad}" y="${y}" font-family="${SANS}" font-size="19.5" fill="${c.muted}">${esc(ln)}</text>`;
+    y += 27;
   });
   if (meta) {
-    g += `<text x="${pad}" y="${h - pad + 5}" font-family="${MONO}" font-size="10.5" letter-spacing="1.5" fill="${c.faint}">${esc(meta)}</text>`;
+    g += `<text x="${pad}" y="${h - pad + 5}" font-family="${MONO}" font-size="13.5" letter-spacing="1" fill="${c.faint}">${esc(meta)}</text>`;
+  }
+  if (dl) {
+    g += `<text x="${w - pad}" y="${h - pad + 6}" text-anchor="end" font-family="${SANS}" font-size="22" font-weight="500" fill="${c.text}"><tspan font-family="${MONO}" font-size="17" fill="${c.accent}">↓ </tspan>${esc(dl)}</text>`;
   }
 
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" role="img" aria-label="${esc(title)}">
@@ -109,7 +112,7 @@ function hero(theme, s) {
   const c = THEMES[theme];
   const h = 430, cx = 1025, cy = 215;
   const ease = "cubic-bezier(.16,1,.3,1)";
-  const typed = s.foot.length, cw = 8.9;
+  const typed = s.foot.length, cw = 12.4;
   return `<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="${h}" viewBox="0 0 1280 ${h}" role="img" aria-label="Talkdedsec">
 <defs>
 <radialGradient id="wash" cx="0" cy="0" r="1" gradientTransform="translate(300 205) scale(760 330)">
@@ -138,14 +141,14 @@ ${MASCOT_CSS}
 </g>
 <rect x="0" y="0" width="1280" height="1" fill="${c.line}"/>
 <rect x="0" y="${h - 1}" width="1280" height="1" fill="${c.line}"/>
-<text class="eyebrow" x="96" y="126" font-family="${MONO}" font-size="12" letter-spacing="4.6" fill="${c.accent}">${esc(s.eyebrow)}</text>
+<text class="eyebrow" x="96" y="126" font-family="${MONO}" font-size="18" letter-spacing="4.6" fill="${c.accent}">${esc(s.eyebrow)}</text>
 <g class="word"><text x="93" y="228" font-family="${SANS}" font-size="94" font-weight="300" letter-spacing="-3.8" fill="${c.text}">Talkdedsec</text></g>
 <rect class="box wipe" x="90" y="148" width="400" height="100" fill="${BRAND}"/>
 <rect class="box rule" x="96" y="254" width="560" height="2" fill="${c.accent}"/>
 <clipPath id="bc"><rect x="96" y="251" width="560" height="8"/></clipPath>
 <g clip-path="url(#bc)"><rect class="sw" x="96" y="251" width="150" height="8" fill="${c.text}" opacity="0"/></g>
-<text x="96" y="${h - 36}" font-family="${MONO}" font-size="12" letter-spacing="1.6" fill="${c.faint}">${esc(s.foot)}</text>
-<rect x="${(96 + typed * cw).toFixed(1)}" y="${h - 46}" width="8" height="13" fill="${c.accent}" style="animation:blink 1.15s step-end infinite"/>
+<text x="96" y="${h - 36}" font-family="${MONO}" font-size="18" letter-spacing="1.6" fill="${c.faint}">${esc(s.foot)}</text>
+<rect x="${(96 + typed * cw).toFixed(1)}" y="${h - 50}" width="10" height="17" fill="${c.accent}" style="animation:blink 1.15s step-end infinite"/>
 </svg>`;
 }
 
@@ -161,9 +164,9 @@ function heading(theme, text) {
   .line { animation: line 7s ease-in-out infinite }
 </style>
 <rect class="dash" x="0" y="34" width="18" height="2" fill="${c.accent}"/>
-<text x="30" y="41" font-family="${MONO}" font-size="12.5" letter-spacing="3.4" fill="${c.text}">${esc(text.toUpperCase())}</text>
-<rect x="${30 + text.length * 11.2}" y="35" width="${w - 30 - text.length * 11.2}" height="1" fill="${c.line}"/>
-<rect class="line" x="${30 + text.length * 11.2}" y="35" width="90" height="1" fill="${c.accent}"/>
+<text x="30" y="42" font-family="${MONO}" font-size="20" letter-spacing="3.4" fill="${c.text}">${esc(text.toUpperCase())}</text>
+<rect x="${30 + text.length * 16.5}" y="35" width="${w - 30 - text.length * 16.5}" height="1" fill="${c.line}"/>
+<rect class="line" x="${30 + text.length * 16.5}" y="35" width="90" height="1" fill="${c.accent}"/>
 </svg>`;
 }
 
@@ -177,27 +180,9 @@ const HERO = {
   foot: "talkdedsec.com",
 };
 
-const W2 = 636, W3 = 418;
+export { THEMES };
 
-const CARDS = {
-  "site-main": { w: W3, h: 200, link: 1, kicker: "studio", title: "talkdedsec.com", lines: ["Tools, games, portfolio,", "notes and CTF writeups.", "Turkish and English."], meta: "NEXT.JS" },
-  "site-projects": { w: W3, h: 200, link: 1, kicker: "portfolio", title: "projects.talkdedsec.com", lines: ["Portfolio in a desktop-OS", "interface: security tools,", "CLI and desktop apps."], meta: "TYPESCRIPT" },
-  "site-ornek": { w: W3, h: 200, link: 1, kicker: "demos", title: "ornek.talkdedsec.com", lines: ["Live demos of the site", "templates on sale."], meta: "NEXT.JS" },
-
-  "cat-tools": { w: W2, h: 200, link: 1, big: "274", kicker: "browser", title: "Developer tools", lines: ["Hashing, base64, JWT, regex, subnet maths, encoding,", "text processing and data formats.", "Runs entirely in the browser."], meta: "TALKDEDSEC.COM/TOOLS" },
-  "cat-games": { w: W2, h: 200, link: 1, big: "212", kicker: "browser", title: "Games", lines: ["Puzzle, strategy, reflex, memory and word games,", "plus larger terminal and sandbox titles."], meta: "TALKDEDSEC.COM/GAMES" },
-
-  "feat-hex": { w: W3, h: 224, link: 1, kicker: "disassembler", title: "tlk-hex", lines: ["Turns PE, ELF and raw", "binaries into readable", "assembly, with a graph view."], meta: "C# · .NET · X86 / X64" },
-  "feat-visual": { w: W3, h: 224, link: 1, kicker: "windows", title: "Talkdedsec Visual", lines: ["Whole-screen colour engine", "written to the display gamma", "ramp. Brightness, contrast,", "gamma and night vision."], meta: "RUST · SLINT · WIN32" },
-  "feat-wymcmd": { w: W3, h: 224, link: 1, kicker: "forensics", title: "Why My CMD Opened", lines: ["A console flashed and", "vanished. This says what", "started it, hours later."], meta: "C# · .NET 10 · ETW" },
-
-  "pil-desktop": { w: 300, h: 214, kicker: "01", title: "Desktop", lines: ["Windows apps and local", "utilities with installers", "and update channels."], meta: "RUST · C# · TAURI" },
-  "pil-web": { w: 300, h: 214, kicker: "02", title: "Web", lines: ["Product sites and", "storefronts. Bilingual,", "server-rendered."], meta: "NEXT.JS · PRISMA" },
-  "pil-systems": { w: 300, h: 214, kicker: "03", title: "Systems", lines: ["Licensing, releases and", "deploys, self-hosted", "on Linux."], meta: "NODE · LINUX · NGINX" },
-  "pil-interactive": { w: 300, h: 214, kicker: "04", title: "Interactive", lines: ["Browser games, puzzles", "and sandbox titles that", "run in the browser."], meta: "TYPESCRIPT · CANVAS" },
-};
-
-const HEADINGS = { "h-featured": "Featured", "h-sites": "Sites", "h-catalogue": "Catalogue", "h-oss": "Open source", "h-stack": "Stack" };
+const HEADINGS = { "h-featured": "Featured", "h-oss": "Open source", "h-stack": "Stack" };
 
 const dir = join(OUT, DIR);
 mkdirSync(dir, { recursive: true });
@@ -205,8 +190,6 @@ for (const theme of ["light", "dark"]) {
   writeFileSync(join(dir, `hero-${theme}.svg`), hero(theme, HERO));
   writeFileSync(join(dir, `foot-${theme}.svg`), foot(theme));
   writeFileSync(join(dir, `rule-${theme}.svg`), rule(theme));
-  // Yan yana kartlarda ışık sırayla aksın diye her karta sırasına göre gecikme verilir.
-  Object.entries(CARDS).forEach(([name, spec], i) => writeFileSync(join(dir, `${name}-${theme}.svg`), card(theme, spec, (i % 4) * 0.45)));
   for (const [name, text] of Object.entries(HEADINGS)) writeFileSync(join(dir, `${name}-${theme}.svg`), heading(theme, text));
 }
 console.log("cards built");

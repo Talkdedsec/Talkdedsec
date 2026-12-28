@@ -7,7 +7,11 @@
       "Rust",
       "Slint",
       "Win32"
-    ]
+    ],
+    "short": {
+      "en": "Colour control for the whole screen: brightness, gamma, night vision.",
+      "tr": "Tüm ekran için renk ayarı: parlaklık, gama, gece görüşü."
+    }
   },
   "tlk-wymcmd": {
     "en": "Finds out what launched that console window — scheduled task, service, registry key or click — hours after it closed.",
@@ -16,7 +20,11 @@
       "C#",
       ".NET 10",
       "ETW"
-    ]
+    ],
+    "short": {
+      "en": "Tells you what opened that console window, even hours later.",
+      "tr": "O konsol penceresini neyin açtığını saatler sonra bile söyler."
+    }
   },
   "tlk-pass": {
     "en": "Offline password generator powered by the Web Crypto API, in a single HTML file.",
@@ -24,7 +32,11 @@
     "stack": [
       "HTML",
       "JavaScript"
-    ]
+    ],
+    "short": {
+      "en": "Offline password generator in a single HTML file.",
+      "tr": "Tek HTML dosyasında, çevrimdışı şifre üreteci."
+    }
   },
   "tlk-pdf": {
     "en": "PDF editor that runs on your device: text, signatures, form filling, highlights, merge and split. In the browser or as a Windows app.",
@@ -34,29 +46,127 @@
       "pdf.js",
       "pdf-lib",
       "Electron"
-    ]
+    ],
+    "short": {
+      "en": "Fill in, sign, edit, merge and split PDFs on your own device.",
+      "tr": "PDF'leri kendi cihazında doldur, imzala, düzenle, birleştir ve böl."
+    }
+  },
+  "scoop-tlk": {
+    "en": "Install and update the Talkdedsec Windows tools with one Scoop command.",
+    "tr": "Talkdedsec Windows araçlarını tek Scoop komutuyla kurar ve günceller.",
+    "short": {
+      "en": "Installs and updates my Windows tools with Scoop.",
+      "tr": "Windows araçlarımı Scoop ile kurar ve günceller."
+    }
   },
   "tlk-rpf": {
     "hidden": true
   },
   "talkdedsec-optimizer": {
     "en": "Windows optimizer with 114 hardware-aware performance, privacy and cleanup tweaks, each undoable in one click.",
-    "tr": "Donanıma göre 114 performans, gizlilik ve temizlik ayarı sunan Windows optimizer; her biri tek tıkla geri alınır."
+    "tr": "Donanıma göre 114 performans, gizlilik ve temizlik ayarı sunan Windows optimizer; her biri tek tıkla geri alınır.",
+    "short": {
+      "en": "114 Windows tweaks picked for your hardware, each undoable in one click.",
+      "tr": "Donanımına göre 114 Windows ayarı, her biri tek tıkla geri alınır."
+    }
   },
   "tlk-save": {
     "en": "Download videos and audio from YouTube, TikTok, Instagram, X and 1800+ sites.",
-    "tr": "YouTube, TikTok, Instagram, X ve 1800'den fazla siteden video ve ses indirir."
+    "tr": "YouTube, TikTok, Instagram, X ve 1800'den fazla siteden video ve ses indirir.",
+    "short": {
+      "en": "Downloads video and audio from YouTube, TikTok and 1800+ sites.",
+      "tr": "YouTube, TikTok ve 1800'den fazla siteden video ve ses indirir."
+    }
   },
   "talkdedsec-code": {
     "en": "Code editor for Windows on the open-source VS Code core: Open VSX, five themes, Turkish UI and a native installer.",
-    "tr": "Açık kaynak VS Code çekirdeği üzerinde Windows kod editörü: Open VSX, beş tema, Türkçe arayüz ve kendi kurulumu."
+    "tr": "Açık kaynak VS Code çekirdeği üzerinde Windows kod editörü: Open VSX, beş tema, Türkçe arayüz ve kendi kurulumu.",
+    "short": {
+      "en": "Telemetry-free code editor for Windows on the open-source VS Code core.",
+      "tr": "Açık kaynak VS Code çekirdeğinde, veri toplamayan Windows kod editörü."
+    }
   },
   "tlk-wsmf": {
     "en": "Finds out which Windows application steals your keyboard focus, and stops it. Tray program in Rust, English and Turkish.",
-    "tr": "Klavye odağını hangi Windows uygulamasının çaldığını bulur ve durdurur. Rust ile yazılmış tepsi programı, İngilizce ve Türkçe."
+    "tr": "Klavye odağını hangi Windows uygulamasının çaldığını bulur ve durdurur. Rust ile yazılmış tepsi programı, İngilizce ve Türkçe.",
+    "short": {
+      "en": "Finds which app steals your keyboard focus, and stops it.",
+      "tr": "Klavye odağını çalan uygulamayı bulur ve durdurur."
+    }
   },
   "tlk-tune": {
     "en": "Terminal music player for Windows. One executable, mouse and keyboard, album art, synced lyrics, ten-band EQ.",
-    "tr": "Windows için terminal müzik çalar. Tek çalıştırılabilir dosya, fare ve klavye, albüm kapağı, eşzamanlı şarkı sözü, on bantlı EQ."
+    "tr": "Windows için terminal müzik çalar. Tek çalıştırılabilir dosya, fare ve klavye, albüm kapağı, eşzamanlı şarkı sözü, on bantlı EQ.",
+    "short": {
+      "en": "Terminal music player with album art, synced lyrics and a ten-band EQ.",
+      "tr": "Albüm kapaklı, eşzamanlı sözlü, on bantlı EQ'lu terminal müzik çalar."
+    }
+  },
+  "tlk-see": {
+    "short": {
+      "en": "TempleOS's oracle in your terminal and browser, driven by your keystrokes.",
+      "tr": "TempleOS'un kâhini, terminalinde ve tarayıcında."
+    }
+  },
+  "tlk-color": {
+    "short": {
+      "en": "Screen colour and display tuner: gamma, temperature, vibrance, profiles.",
+      "tr": "Ekran rengi ve görüntü ayarı: gama, sıcaklık, canlılık, profiller."
+    }
+  },
+  "clipdeck": {
+    "short": {
+      "en": "Fast, encrypted clipboard history with an emoji and symbol picker.",
+      "tr": "Hızlı, şifreli pano geçmişi; emoji ve sembol seçicisiyle."
+    }
+  },
+  "tlk-dpi": {
+    "short": {
+      "en": "DPI bypass tool that splits TLS and HTTP handshakes, with a terminal UI.",
+      "tr": "TLS ve HTTP el sıkışmalarını bölen, terminal arayüzlü DPI aracı."
+    }
+  },
+  "termanim": {
+    "short": {
+      "en": "77 ASCII animations for the terminal, as a Rust library and a gallery.",
+      "tr": "Terminal için 77 ASCII animasyon; Rust kütüphanesi ve galeri."
+    }
+  },
+  "seesent": {
+    "short": {
+      "en": "Shows what your apps send, and where it goes.",
+      "tr": "Uygulamalarının ne gönderdiğini ve nereye gittiğini gösterir."
+    }
+  },
+  "coolcurve": {
+    "short": {
+      "en": "Fan control for Windows laptops: presets or your own curve.",
+      "tr": "Windows laptoplar için fan kontrolü: hazır modlar ya da kendi eğrin."
+    }
+  },
+  "tlk-ascii": {
+    "short": {
+      "en": "Turns images, video and text into glowing ASCII art.",
+      "tr": "Resim, video ve yazıyı parlayan ASCII sanatına çevirir."
+    }
+  },
+  "tlk-hex": {
+    "short": {
+      "en": "Reads EXE, DLL and ELF files as assembly, without running them.",
+      "tr": "EXE, DLL ve ELF dosyalarının içini, çalıştırmadan gösterir."
+    }
+  },
+  "tlk-html-viewer": {
+    "short": {
+      "en": "HTML, CSS and JavaScript editor with a live preview.",
+      "tr": "Canlı önizlemeli HTML, CSS ve JavaScript editörü."
+    }
+  },
+  "easy-calc": {
+    "short": {
+      "en": "Percentage, discount and VAT calculator for the browser.",
+      "tr": "Tarayıcıda yüzde, indirim ve KDV hesaplayıcı."
+    }
   }
 }

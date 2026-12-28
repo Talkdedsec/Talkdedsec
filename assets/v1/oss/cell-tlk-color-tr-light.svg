@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="427" height="204" viewBox="0 0 427 204" role="img" aria-label="tlk-color">
+<style>
+  @keyframes tick { 0%,100% { transform: scaleY(1) } 50% { transform: scaleY(.45) } }
+  .tick { transform-box: fill-box; transform-origin: center; animation: tick 4s 2.5s ease-in-out infinite }
+</style>
+<rect width="427" height="204" fill="#FFFFFF"/>
+
+<rect x="0" y="202.5" width="427" height="1.5" fill="#E3E5E8"/>
+<rect class="tick" x="26" y="27" width="3.5" height="26" rx="1.7" fill="#4F7A00"/>
+<text x="42" y="49" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="25" font-weight="700" letter-spacing="-.3" fill="#0B0C0E">tlk-color</text>
+<text x="42" y="84" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="21.5" fill="#4B5057">Ekran rengi ve görüntü ayarı:</text>
+<text x="42" y="112" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="21.5" fill="#4B5057">gama, sıcaklık, canlılık,</text>
+<text x="42" y="140" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="21.5" fill="#4B5057">profiller.</text>
+<text x="42" y="182" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="15.5" letter-spacing="1" fill="#4B5057">C#</text>
+<text x="419" y="183" text-anchor="end" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="21" font-weight="500" fill="#0B0C0E"><tspan font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="16" fill="#4F7A00">↓ </tspan>38</text>
+</svg>

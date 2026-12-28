@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="427" height="204" viewBox="0 0 427 204" role="img" aria-label="talkdedsec-code">
+<style>
+  @keyframes tick { 0%,100% { transform: scaleY(1) } 50% { transform: scaleY(.45) } }
+  .tick { transform-box: fill-box; transform-origin: center; animation: tick 4s 1.0s ease-in-out infinite }
+</style>
+<rect width="427" height="204" fill="#0D1117"/>
+
+<rect x="0" y="202.5" width="427" height="1.5" fill="#252A32"/>
+<rect class="tick" x="26" y="27" width="3.5" height="26" rx="1.7" fill="#B6FF00"/>
+<text x="42" y="49" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="25" font-weight="700" letter-spacing="-.3" fill="#F2F4F7">talkdedsec-code</text>
+<text x="42" y="84" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="21.5" fill="#B4BBC5">Açık kaynak VS Code</text>
+<text x="42" y="112" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="21.5" fill="#B4BBC5">çekirdeğinde, veri toplamayan</text>
+<text x="42" y="140" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="21.5" fill="#B4BBC5">Windows kod editörü.</text>
+<text x="42" y="182" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="15.5" letter-spacing="1" fill="#B4BBC5">TYPESCRIPT</text>
+<text x="419" y="183" text-anchor="end" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="21" font-weight="500" fill="#F2F4F7"><tspan font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="16" fill="#B6FF00">↓ </tspan>26</text>
+</svg>
