@@ -11,5 +11,5 @@
 <text x="42" y="84" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="21.5" fill="#B4BBC5">Donanımına göre 114 Windows ayarı,</text>
 <text x="42" y="112" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="21.5" fill="#B4BBC5">her biri tek tıkla geri alınır.</text>
 <text x="42" y="182" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="15.5" letter-spacing="1" fill="#B4BBC5">TYPESCRIPT</text>
-<text x="419" y="183" text-anchor="end" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="21" font-weight="500" fill="#F2F4F7"><tspan font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="16" fill="#B6FF00">↓ </tspan>42</text>
+<text x="419" y="183" text-anchor="end" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="21" font-weight="500" fill="#F2F4F7"><tspan font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="16" fill="#B6FF00">↓ </tspan>43</text>
 </svg>
