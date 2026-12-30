@@ -57,8 +57,6 @@ Each of them ships a README in English and Turkish, a security policy and CI.
 
 **Talkdedsec Editor** — a Windows code editor built on an open-source core with the telemetry layer removed at the source. Own release channel, themes, documentation and support flow. Releases live on the [talkdedseccode](https://github.com/talkdedseccode) account.
 
-**Site templates** — production Next.js templates with live demos at [ornek.talkdedsec.com](https://ornek.talkdedsec.com).
-
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/v1/rule-dark.svg"><img width="100%" src="assets/v1/rule-light.svg" alt=""></picture>
 
 <p align="center">

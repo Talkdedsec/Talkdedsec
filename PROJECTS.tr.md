@@ -59,9 +59,6 @@ Hepsinde İngilizce ve Türkçe README, bir güvenlik politikası ve CI var.
 sökülmüş bir Windows kod editörü. Kendi sürüm kanalı, temaları, dokümantasyonu ve destek akışı var.
 Sürümler [talkdedseccode](https://github.com/talkdedseccode) hesabında.
 
-**Site şablonları** — üretim kalitesinde Next.js şablonları, canlı demoları
-[ornek.talkdedsec.com](https://ornek.talkdedsec.com) adresinde.
-
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/v1/rule-dark.svg"><img width="100%" src="assets/v1/rule-light.svg" alt=""></picture>
 
 <p align="center">
