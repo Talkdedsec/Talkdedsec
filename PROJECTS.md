@@ -22,8 +22,9 @@ Repositories are opened one at a time. This table is rebuilt daily from the GitH
 
 <!-- OSS:START -->
 <p>
-  <a href="https://github.com/Talkdedsec/tlk-wymcmd"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v1/oss/tlk-wymcmd-en-dark.svg"><img width="100%" src="assets/v1/oss/tlk-wymcmd-en-light.svg" alt="tlk-wymcmd: Finds out what launched that console window — scheduled task, service, registry key or click — hours after it closed."></picture></a>
   <a href="https://github.com/Talkdedsec/solotab"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v1/oss/solotab-en-dark.svg"><img width="100%" src="assets/v1/oss/solotab-en-light.svg" alt="solotab: Turn any website into a Windows program: its own window, icon, sign-in and Start menu entry. One small file, no Node or Rust. English and Turkish."></picture></a>
+  <a href="https://github.com/Talkdedsec/termanim"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v1/oss/termanim-en-dark.svg"><img width="100%" src="assets/v1/oss/termanim-en-light.svg" alt="termanim: 77 ASCII animations for the terminal: loaders, text effects, scenes, physics, 3D models and audio. Rust library + CLI gallery."></picture></a>
+  <a href="https://github.com/Talkdedsec/tlk-wymcmd"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v1/oss/tlk-wymcmd-en-dark.svg"><img width="100%" src="assets/v1/oss/tlk-wymcmd-en-light.svg" alt="tlk-wymcmd: Finds out what launched that console window — scheduled task, service, registry key or click — hours after it closed."></picture></a>
   <a href="https://github.com/Talkdedsec/scoop-tlk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v1/oss/scoop-tlk-en-dark.svg"><img width="100%" src="assets/v1/oss/scoop-tlk-en-light.svg" alt="scoop-tlk: Install and update the Talkdedsec Windows tools with one Scoop command."></picture></a>
   <a href="https://github.com/Talkdedsec/coolcurve"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v1/oss/coolcurve-en-dark.svg"><img width="100%" src="assets/v1/oss/coolcurve-en-light.svg" alt="coolcurve: Fan control for Windows laptops: quiet, balanced and cool presets, or draw your own fan curve"></picture></a>
   <a href="https://github.com/Talkdedsec/seesent"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v1/oss/seesent-en-dark.svg"><img width="100%" src="assets/v1/oss/seesent-en-light.svg" alt="seesent: See what the apps on your Windows PC send, and where it goes."></picture></a>
@@ -43,10 +44,9 @@ Repositories are opened one at a time. This table is rebuilt daily from the GitH
   <a href="https://github.com/Talkdedsec/easy-calc"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v1/oss/easy-calc-en-dark.svg"><img width="100%" src="assets/v1/oss/easy-calc-en-light.svg" alt="easy-calc: Percentage, discount, increase and VAT calculator. Mobile-friendly, private, English and Turkish."></picture></a>
   <a href="https://github.com/Talkdedsec/tlk-color"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v1/oss/tlk-color-en-dark.svg"><img width="100%" src="assets/v1/oss/tlk-color-en-light.svg" alt="tlk-color: Screen color and display tuner for Windows: gamma, temperature, NVIDIA vibrance, profiles, custom resolutions."></picture></a>
   <a href="https://github.com/Talkdedsec/talkdedsec-optimizer"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v1/oss/talkdedsec-optimizer-en-dark.svg"><img width="100%" src="assets/v1/oss/talkdedsec-optimizer-en-light.svg" alt="talkdedsec-optimizer: Windows optimizer with 114 hardware-aware performance, privacy and cleanup tweaks, each undoable in one click."></picture></a>
-  <a href="https://github.com/Talkdedsec/termanim"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v1/oss/termanim-en-dark.svg"><img width="100%" src="assets/v1/oss/termanim-en-light.svg" alt="termanim: 77 ASCII animations for the terminal: loaders, text effects, scenes, physics, 3D models and audio. Rust library + CLI gallery."></picture></a>
 </p>
 
-<sub>Synced 29 Dec 2026 · public repositories only</sub>
+<sub>Synced 30 Dec 2026 · public repositories only</sub>
 <!-- OSS:END -->
 
 Each of them ships a README in English and Turkish, a security policy and CI.
