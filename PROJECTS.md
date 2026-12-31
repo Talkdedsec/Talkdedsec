@@ -46,7 +46,7 @@ Repositories are opened one at a time. This table is rebuilt daily from the GitH
   <a href="https://github.com/Talkdedsec/talkdedsec-optimizer"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v1/oss/talkdedsec-optimizer-en-dark.svg"><img width="100%" src="assets/v1/oss/talkdedsec-optimizer-en-light.svg" alt="talkdedsec-optimizer: Windows optimizer with 114 hardware-aware performance, privacy and cleanup tweaks, each undoable in one click."></picture></a>
 </p>
 
-<sub>Synced 30 Dec 2026 · public repositories only</sub>
+<sub>Synced 31 Dec 2026 · public repositories only</sub>
 <!-- OSS:END -->
 
 Each of them ships a README in English and Turkish, a security policy and CI.

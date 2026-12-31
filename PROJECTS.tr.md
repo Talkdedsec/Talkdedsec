@@ -46,7 +46,7 @@ Depolar tek tek açılıyor. Bu tablo her gün GitHub API'sinden yeniden üretil
   <a href="https://github.com/Talkdedsec/talkdedsec-optimizer"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v1/oss/talkdedsec-optimizer-tr-dark.svg"><img width="100%" src="assets/v1/oss/talkdedsec-optimizer-tr-light.svg" alt="talkdedsec-optimizer: Donanıma göre 114 performans, gizlilik ve temizlik ayarı sunan Windows optimizer; her biri tek tıkla geri alınır."></picture></a>
 </p>
 
-<sub>30 Ara 2026 tarihinde eşitlendi · yalnızca açık depolar</sub>
+<sub>31 Ara 2026 tarihinde eşitlendi · yalnızca açık depolar</sub>
 <!-- OSS:END -->
 
 Hepsinde İngilizce ve Türkçe README, bir güvenlik politikası ve CI var.
