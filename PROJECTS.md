@@ -22,6 +22,7 @@ Repositories are opened one at a time. This table is rebuilt daily from the GitH
 
 <!-- OSS:START -->
 <p>
+  <a href="https://github.com/Talkdedsec/tlk-studio"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v1/oss/tlk-studio-en-dark.svg"><img width="100%" src="assets/v1/oss/tlk-studio-en-light.svg" alt="tlk-studio: Run Claude, Codex and Gemini side by side on one canvas. Free and open source."></picture></a>
   <a href="https://github.com/Talkdedsec/seesent"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v1/oss/seesent-en-dark.svg"><img width="100%" src="assets/v1/oss/seesent-en-light.svg" alt="seesent: See what the apps on your Windows PC send, and where it goes."></picture></a>
   <a href="https://github.com/Talkdedsec/solotab"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v1/oss/solotab-en-dark.svg"><img width="100%" src="assets/v1/oss/solotab-en-light.svg" alt="solotab: Turn any website into a Windows program: its own window, icon, sign-in and Start menu entry. One small file, no Node or Rust. English and Turkish."></picture></a>
   <a href="https://github.com/Talkdedsec/termanim"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v1/oss/termanim-en-dark.svg"><img width="100%" src="assets/v1/oss/termanim-en-light.svg" alt="termanim: 77 ASCII animations for the terminal: loaders, text effects, scenes, physics, 3D models and audio. Rust library + CLI gallery."></picture></a>
@@ -46,7 +47,7 @@ Repositories are opened one at a time. This table is rebuilt daily from the GitH
   <a href="https://github.com/Talkdedsec/talkdedsec-optimizer"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v1/oss/talkdedsec-optimizer-en-dark.svg"><img width="100%" src="assets/v1/oss/talkdedsec-optimizer-en-light.svg" alt="talkdedsec-optimizer: Windows optimizer with 114 hardware-aware performance, privacy and cleanup tweaks, each undoable in one click."></picture></a>
 </p>
 
-<sub>Synced 01 Jan 2027 · public repositories only</sub>
+<sub>Synced 02 Jan 2027 · public repositories only</sub>
 <!-- OSS:END -->
 
 Each of them ships a README in English and Turkish, a security policy and CI.
